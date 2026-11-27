@@ -7,6 +7,7 @@
 **Tu agente de escritorio vive en el notch.**
 Le hablas o le escribes y resuelve tu correo, tu agenda, tus apps y tus archivos,
 con los planes de Claude, ChatGPT o Google que ya pagas. Sin llaves de API.
+Para Mac, Windows y Linux.
 
 [**Página de Chonita**](https://anndreloopez012.github.io/chonita-descargas/) ·
 [**Descargar la última versión**](https://github.com/anndreloopez012/chonita-descargas/releases/latest) ·
@@ -25,10 +26,16 @@ Entra a **[la última versión](https://github.com/anndreloopez012/chonita-desca
 | Mac con chip de Apple (M1 en adelante) | `Chonita-<versión>-arm64.dmg` | macOS 13 o más nuevo |
 | Mac con Intel | `Chonita-<versión>-x64.dmg` | macOS 13 o más nuevo |
 | Windows | `Chonita-<versión>-x64.exe` | Windows 10 u 11, 64 bits |
+| Linux x64 (Debian, Ubuntu) | `Chonita-<versión>-amd64.deb` | Debian o Ubuntu x64 |
+| Linux x64 (cualquier distribución) | `Chonita-<versión>-x86_64.AppImage` | Linux x64 |
+| Linux ARM (Debian, Ubuntu) | `Chonita-<versión>-arm64.deb` | Debian o Ubuntu arm64 |
+| Linux ARM (cualquier distribución) | `Chonita-<versión>-arm64.AppImage` | Linux arm64 |
 
 > **¿Qué chip tiene mi Mac?** Menú Apple → Acerca de esta Mac. Si dice «Chip Apple M…», es chip de Apple; si dice «Procesador Intel», es Intel.
 
 ## Instalar
+
+Los instaladores todavía no llevan la firma de Apple ni la de Microsoft: la primera vez, macOS y Windows avisan que no pueden verificarla. La app es la misma; solo hay que permitirla una vez.
 
 <table>
 <tr>
@@ -39,15 +46,15 @@ Entra a **[la última versión](https://github.com/anndreloopez012/chonita-desca
 <td valign="top">
 
 1. Abre el `.dmg` y arrastra Chonita a **Aplicaciones**.
-2. La primera vez, macOS dice que no puede verificarla porque todavía no lleva el sello de Apple. Pulsa **Listo**.
-3. Ve a **Ajustes del Sistema → Privacidad y seguridad**. Abajo aparece «Se bloqueó Chonita»: pulsa **Abrir igualmente**.
+2. En Aplicaciones, clic derecho sobre Chonita → **Abrir**, y confirma.
+3. Si macOS no te deja: **Configuración del Sistema → Privacidad y seguridad**. Abajo aparece Chonita: pulsa **Abrir igualmente**.
 4. Chonita te guía para dar los permisos y conectar tus IA.
 
 </td>
 <td valign="top">
 
 1. Abre el `.exe`.
-2. Si aparece «Windows protegió tu PC», pulsa **Más información → Ejecutar de todas formas**. Sale porque el instalador todavía no va firmado.
+2. Si aparece «Windows protegió tu PC», pulsa **Más información → Ejecutar de todas formas**.
 3. Elige la carpeta y termina. Chonita queda en el menú Inicio.
 4. Ábrela y conecta tus IA desde **Ajustes**.
 
@@ -55,11 +62,18 @@ Entra a **[la última versión](https://github.com/anndreloopez012/chonita-desca
 </tr>
 </table>
 
+**En Linux:** con el `.deb`, en la carpeta de descarga ejecuta `sudo apt install ./Chonita-<versión>-amd64.deb` (o el `arm64`). Con el AppImage, dale permiso de ejecución desde sus propiedades (o `chmod +x`) y ábrelo; si no abre, instala FUSE 2 (`libfuse2` en Debian 12, `libfuse2t64` en Ubuntu 24.04).
+
+**Al primer arranque** Chonita ofrece instalar, con un solo sí, el dictado, un modelo que responde en tu equipo y la voz natural (unos 6 GB en Mac con chip de Apple). Ves cada pieza con su tamaño y licencia, puedes elegir o dejarlo para después.
+
 ## Qué hace
 
 | | |
 |---|---|
-| **Siempre a mano** | Pasa el mouse por el notch o pulsa <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>Espacio</kbd>. En Windows vive en una píldora arriba al centro. |
+| **Siempre a mano** | Pasa el mouse por el notch o pulsa <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>Espacio</kbd>. En Windows y Linux vive en una píldora arriba al centro, y en cualquier sistema puede flotar como avatar. |
+| **Seis personajes** | Chonita, Orbit, Alki, Kivo, Kivi o Nimbo+ (colaboraciones con Campuslands, ALCORE, KINVO, KINVO Express y Softplus), personalizables. |
+| **Voz inmediata** | Acción directa, respuesta local con un modelo en tu equipo, y la IA grande solo cuando hace falta. Se deja interrumpir. |
+| **En tu teléfono** | Decisiones y permisos, chats de las tres IA, voz, control del equipo, tu agenda y avisos. Se vincula con un QR. |
 | **Tus tres IA** | Claude (con Claude Code), ChatGPT (con Codex) y Google (con Antigravity). Si una se queda sin cupo, sigue la otra. «Pregunta a las tres» para comparar. |
 | **Al instante y sin gastar plan** | La hora, tu agenda de hoy, abrir o cerrar apps, volumen, modo oscuro, música, temporizadores y pomodoro. |
 | **Controla tu equipo** | Apps, archivos, comandos, botones y menús de cualquier app, ventanas lado a lado y la página del navegador. |
@@ -87,7 +101,7 @@ Chonita es gratis. Lo que le pide a una IA se descuenta de tu plan de Claude, Ch
 <details>
 <summary><b>¿Qué necesito?</b></summary>
 
-Un Mac con macOS 13 o más nuevo, o una PC con Windows 10 u 11 de 64 bits, y al menos una cuenta de Claude, ChatGPT o Google con su plan. Chonita instala el programa oficial de cada una y te ayuda a conectarlo desde Ajustes.
+Un Mac con macOS 13 o más nuevo, una PC con Windows 10 u 11 de 64 bits, o Linux x64 o ARM, y al menos una cuenta de Claude, ChatGPT o Google con su plan. Chonita instala el programa oficial de cada una y te ayuda a conectarlo desde Ajustes.
 </details>
 
 <details>
@@ -97,9 +111,9 @@ Te avisa. Desde la versión 1.0.4 revisa este repositorio al abrirse y cada 6 ho
 </details>
 
 <details>
-<summary><b>¿Funciona igual en Windows?</b></summary>
+<summary><b>¿Funciona igual en Windows y Linux?</b></summary>
 
-Casi todo. En lugar del notch vive en una píldora arriba al centro, el correo va por Outlook y las notas por Notas rápidas de Windows. Lo propio de macOS, como Apple Notes o los Atajos, no está.
+Casi todo. En lugar del notch vive en una píldora arriba al centro o como avatar flotante, y el correo va por Outlook en Windows y por Thunderbird en Linux. Lo propio de macOS, como Apple Notes o los Atajos, no está.
 </details>
 
 ## Sobre este repositorio
