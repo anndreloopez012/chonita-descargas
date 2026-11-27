@@ -70,15 +70,71 @@
     }
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
   // Los hermanos aparecen en cascada.
-  for (const grupo of $$('.tres, .bento, .lista-poderes, .garantias, .plataformas, .instalar, .acordeon')) {
+  for (const grupo of $$('.tres, .bento, .lista-poderes, .garantias, .plataformas, .instalar, .acordeon, .movil-lista')) {
     $$(':scope > .revelar', grupo).forEach((n, i) => n.style.setProperty('--retraso', `${Math.min(i, 8) * 70}ms`));
   }
   $$('.revelar').forEach((n) => vigia.observe(n));
 
+  // ---------------- personajes ----------------
+  // Chonita es el dibujo vivo de siempre; los demás, tiras de pixel-art: 6 cuadros de reposo y 4 de saludo.
+  const REPOSO = [280, 110, 110, 140, 140, 320];
+  const SALUDO = [140, 140, 140, 280];
+  const CUADROS = 10;
+  const elencoChonita = M.crear($('#elenco-chonita'), { tamano: 'grande', interactiva: true });
+  M.crear($('#actor-chonita'), { tamano: 'mini' });
+  miradas.push(elencoChonita);
+  const sprite = $('#elenco-sprite');
+  const actores = $$('.actor');
+  let actor = 'chonita';
+  let cola = [];
+  let reloj = 0;
+  let elencoVisible = false;
+
+  function cuadro(i) { sprite.style.backgroundPosition = `${(i / (CUADROS - 1)) * 100}% 0`; }
+  function seguir() {
+    clearTimeout(reloj);
+    if (actor === 'chonita' || !elencoVisible || document.hidden) return;
+    if (reducido) { cuadro(0); return; }
+    if (!cola.length) cola = REPOSO.map((ms, i) => [i, ms]);
+    const [i, ms] = cola.shift();
+    cuadro(i);
+    reloj = setTimeout(seguir, ms);
+  }
+  function elegirActor(boton) {
+    const id = boton.dataset.actor;
+    actores.forEach((b) => b.setAttribute('aria-pressed', String(b === boton)));
+    $('#elenco-nombre').textContent = $('.actor-nombre', boton).textContent;
+    $('#elenco-credito').textContent = boton.dataset.credito || '';
+    $('.elenco').style.setProperty('--acento', boton.style.getPropertyValue('--acento'));
+    actor = id;
+    const esChonita = id === 'chonita';
+    $('#elenco-chonita').hidden = esChonita ? false : true;
+    sprite.hidden = esChonita;
+    if (esChonita) {
+      clearTimeout(reloj);
+      elencoChonita.gesto('saludar');
+      return;
+    }
+    sprite.style.backgroundImage = `url("assets/personajes/${id}.webp")`;
+    // Saluda dos veces al llegar y vuelve al reposo.
+    cola = reducido ? [] : [...SALUDO, ...SALUDO].map((ms, i) => [6 + (i % 4), ms]);
+    sprite.classList.remove('llega');
+    void sprite.offsetWidth;
+    sprite.classList.add('llega');
+    seguir();
+  }
+  actores.forEach((b) => b.addEventListener('click', () => elegirActor(b)));
+  sprite.addEventListener('click', () => { if (actor !== 'chonita' && !reducido) { cola = SALUDO.map((ms, i) => [6 + i, ms]); seguir(); } });
+  new IntersectionObserver(([e]) => { elencoVisible = e.isIntersecting; seguir(); }, { threshold: 0.2 }).observe($('.elenco-escenario'));
+  document.addEventListener('visibilitychange', seguir);
+
   // ---------------- qué equipo tienes ----------------
+  const ua = navigator.userAgent || '';
+  function archLinux() { return /aarch64|arm64|armv8|armv9/i.test(ua) ? 'linux-arm64' : 'linux-x64'; }
   function detectar() {
-    const ua = navigator.userAgent || '';
     const plataforma = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || '';
+    // Los teléfonos no instalan la app de escritorio: se quedan con lo de siempre.
+    if (/Android|iPhone|iPad|iPod/i.test(ua) || /Android|iOS/i.test(plataforma)) return '';
     if (/Win/i.test(plataforma) || /Windows/i.test(ua)) return 'win';
     if (/Mac/i.test(plataforma) || /Macintosh/i.test(ua)) {
       // El navegador no dice el chip; la tarjeta gráfica a veces sí («Intel», «AMD»).
@@ -90,45 +146,63 @@
       } catch { /* sin WebGL: se queda en chip de Apple */ }
       return 'mac-arm64';
     }
+    if (/Linux|X11|CrOS/i.test(plataforma) || /Linux|X11/i.test(ua)) return archLinux();
     return '';
   }
 
   const NOMBRES = {
-    'mac-arm64': { titulo: 'Descargar para Mac', detalle: 'chip de Apple' },
-    'mac-x64': { titulo: 'Descargar para Mac', detalle: 'con Intel' },
-    win: { titulo: 'Descargar para Windows', detalle: '10 y 11' },
+    'mac-arm64': { titulo: 'Descargar para Mac', corto: 'Para Mac', detalle: 'chip de Apple', ico: 'mac' },
+    'mac-x64': { titulo: 'Descargar para Mac', corto: 'Para Mac', detalle: 'con Intel', ico: 'mac' },
+    win: { titulo: 'Descargar para Windows', corto: 'Para Windows', detalle: '10 y 11', ico: 'win' },
+    'linux-x64-deb': { titulo: 'Descargar para Linux', corto: 'Paquete .deb', detalle: '.deb · Debian y Ubuntu', ico: 'linux' },
+    'linux-arm64-deb': { titulo: 'Descargar para Linux', corto: 'Paquete .deb', detalle: '.deb ARM · Debian y Ubuntu', ico: 'linux' },
+    'linux-x64': { titulo: 'Descargar para Linux', corto: 'AppImage', detalle: 'x64 · cualquier distribución', ico: 'linux' },
+    'linux-arm64': { titulo: 'Descargar para Linux', corto: 'AppImage', detalle: 'ARM · cualquier distribución', ico: 'linux' },
   };
-  const equipo = detectar();
-  if (equipo) $(`.plataforma[data-plataforma="${equipo}"]`).classList.add('sugerida');
-  else $('.plataforma[data-plataforma="mac-arm64"]').classList.add('sugerida');
+  const ICONOS = {
+    mac: '<path d="M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5V16H4z"/><path d="M10 5h4v1.2a.8.8 0 0 1-.8.8h-2.4a.8.8 0 0 1-.8-.8z" class="relleno"/><path d="M2 17h20l-1 2H3z"/>',
+    win: '<path d="M3 5.5 10.5 4.4v7.1H3zM12 4.2 21 3v8.5h-9zM3 13h7.5v7.1L3 19zM12 13h9v8l-9-1.2z" class="relleno"/>',
+    linux: '<rect x="3" y="4.5" width="18" height="14" rx="2"/><path d="m7 9.5 3 2.5-3 2.5M12 15h5"/>',
+  };
+  // Tamaños de la versión que trae la página (megas), mientras llega la última.
+  const RESPALDO = { 'mac-arm64': 129, 'mac-x64': 136, win: 122, 'linux-x64': 124, 'linux-x64-deb': 98, 'linux-arm64': 125, 'linux-arm64-deb': 94 };
 
-  // Botones de la portada: el de tu equipo primero, el otro sistema al lado.
+  let equipo = detectar();
+  let archivos = {};
+
+  function pintarEquipo() {
+    const familia = equipo.startsWith('linux') ? 'linux' : equipo;
+    $$('.plataforma').forEach((p) => p.classList.toggle('sugerida', p.dataset.plataforma === (familia || 'mac-arm64')));
+    $$('.arq').forEach((a) => a.classList.toggle('sugerida', a.dataset.arq === equipo));
+    // Las órdenes de Linux llevan el archivo de tu arquitectura.
+    const arm = equipo === 'linux-arm64';
+    $$('[data-nombre]').forEach((n) => {
+      n.dataset.nombre = n.dataset.nombre.replace(arm ? 'linux-x64' : 'linux-arm64', arm ? 'linux-arm64' : 'linux-x64');
+    });
+    pintarPortada();
+  }
+
+  // Botones de la portada: el de tu equipo primero y, al lado, la otra opción que más te sirve.
   function pintarPortada() {
-    const principal = equipo || 'mac-arm64';
-    const otra = principal === 'win' ? 'mac-arm64' : 'win';
+    const principal = equipo.startsWith('linux') ? `${equipo}-deb` : (equipo || 'mac-arm64');
+    const otra = equipo.startsWith('linux') ? equipo : principal === 'win' ? 'mac-arm64' : 'win';
     const p = $('#descarga-principal');
     const s = $('#descarga-secundaria');
     p.dataset.descarga = principal;
     s.dataset.descarga = otra;
+    $('.ico', p).innerHTML = ICONOS[NOMBRES[principal].ico];
+    $('.ico', s).innerHTML = ICONOS[NOMBRES[otra].ico];
     $('#principal-titulo').textContent = NOMBRES[principal].titulo;
     $('#principal-detalle').innerHTML = `${NOMBRES[principal].detalle} · <span data-tam="${principal}"></span>`;
-    $('#secundaria-titulo').textContent = otra === 'win' ? 'Para Windows' : 'Para Mac';
+    $('#secundaria-titulo').textContent = NOMBRES[otra].corto;
     $('#secundaria-detalle').innerHTML = `${NOMBRES[otra].detalle} · <span data-tam="${otra}"></span>`;
-    const iconoMac = $('.plataforma[data-plataforma="mac-arm64"] .ico-plat');
-    if (principal === 'win') {
-      // Intercambia los íconos de los botones.
-      const ip = $('.ico', p).outerHTML;
-      $('.ico', p).outerHTML = $('.ico', s).outerHTML;
-      $('.ico', s).outerHTML = ip;
-    }
-    return iconoMac;
+    aplicar();
   }
-  pintarPortada();
 
   // ---------------- descargas al día ----------------
   const tam = (b) => `${Math.round(b / 1048576)} MB`;
   const FALLA = `https://github.com/${REPO}/releases/latest`;
-  function aplicar(archivos, version, fecha) {
+  function aplicar(version, fecha) {
     for (const a of $$('[data-descarga]')) {
       const x = archivos[a.dataset.descarga];
       a.href = x ? x.url : FALLA;
@@ -137,17 +211,40 @@
       const x = archivos[n.dataset.tam];
       n.textContent = x ? tam(x.tam) : '';
     }
+    for (const n of $$('[data-nombre]')) {
+      const x = archivos[n.dataset.nombre];
+      if (x && x.nombre) n.textContent = x.nombre;
+    }
     if (version) $$('[data-version]').forEach((n) => { n.textContent = version; });
     if (fecha) $$('[data-fecha]').forEach((n) => { n.textContent = ` · ${fecha}`; });
   }
-  // Tamaños de la versión que trae la página, mientras llega la última.
-  aplicar({
-    'mac-arm64': { url: $('.plataforma[data-plataforma="mac-arm64"] a').href, tam: 124 * 1048576 },
-    'mac-x64': { url: $('.plataforma[data-plataforma="mac-x64"] a').href, tam: 131 * 1048576 },
-    win: { url: $('.plataforma[data-plataforma="win"] a').href, tam: 114 * 1048576 },
-  });
+  // Primero, los enlaces de la versión que trae la página.
+  for (const a of $$('.plataformas [data-descarga]')) {
+    const clave = a.dataset.descarga;
+    archivos[clave] = { url: a.href, tam: RESPALDO[clave] * 1048576, nombre: decodeURIComponent(a.href.split('/').pop()) };
+  }
+  pintarEquipo();
 
-  function novedades(texto) {
+  // Chrome dice la arquitectura de verdad; si es ARM, se cambia a la de ARM.
+  if (equipo === 'linux-x64' && navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+    navigator.userAgentData.getHighEntropyValues(['architecture'])
+      .then((d) => { if (/arm/i.test(d.architecture || '')) { equipo = 'linux-arm64'; pintarEquipo(); } })
+      .catch(() => {});
+  }
+
+  // Cada archivo de la versión, por su nombre.
+  function claveDe(nombre) {
+    if (/arm64\.dmg$/i.test(nombre)) return 'mac-arm64';
+    if (/(x64|intel)\.dmg$/i.test(nombre)) return 'mac-x64';
+    if (/\.exe$/i.test(nombre)) return 'win';
+    if (/(amd64|x86_64|x64)\.deb$/i.test(nombre)) return 'linux-x64-deb';
+    if (/(arm64|aarch64)\.deb$/i.test(nombre)) return 'linux-arm64-deb';
+    if (/(x86_64|amd64|x64)\.AppImage$/i.test(nombre)) return 'linux-x64';
+    if (/(arm64|aarch64)\.AppImage$/i.test(nombre)) return 'linux-arm64';
+    return '';
+  }
+
+  function novedades(texto, version) {
     const lineas = String(texto || '').split('\n').map((l) => l.trim()).filter((l) => /^[-*] /.test(l));
     if (!lineas.length) return;
     const lista = $('#novedades-lista');
@@ -162,22 +259,24 @@
       });
       lista.append(li);
     }
-    $('#novedades').hidden = false;
+    $('#novedades-version').textContent = version;
   }
 
   fetch(`https://api.github.com/repos/${REPO}/releases/latest`, { headers: { Accept: 'application/vnd.github+json' } })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
     .then((rel) => {
-      const archivos = {};
+      const nuevos = {};
       for (const a of rel.assets || []) {
-        const fila = { url: a.browser_download_url, tam: a.size };
-        if (/arm64\.dmg$/i.test(a.name)) archivos['mac-arm64'] = fila;
-        else if (/x64\.dmg$/i.test(a.name)) archivos['mac-x64'] = fila;
-        else if (/\.exe$/i.test(a.name)) archivos.win = fila;
+        const clave = claveDe(a.name || '');
+        if (clave) nuevos[clave] = { url: a.browser_download_url, tam: a.size, nombre: a.name };
       }
+      if (!Object.keys(nuevos).length) return;
+      archivos = nuevos;
+      const version = String(rel.tag_name || '').replace(/^v/, '');
       const fecha = rel.published_at ? new Date(rel.published_at).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-      aplicar(archivos, String(rel.tag_name || '').replace(/^v/, ''), fecha);
-      novedades(rel.body);
+      aplicar(version, fecha);
+      // Las novedades de la 3.0 ya vienen escritas en la página; las de una versión más nueva salen de la publicación.
+      if (version && !/^3\.0(\.|$)/.test(version)) novedades(rel.body, version);
     })
     .catch(() => { /* se quedan los enlaces de la versión que trae la página */ });
 
