@@ -275,8 +275,8 @@
       const version = String(rel.tag_name || '').replace(/^v/, '');
       const fecha = rel.published_at ? new Date(rel.published_at).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
       aplicar(version, fecha);
-      // Las novedades de la 3.0 ya vienen escritas en la página; las de una versión más nueva salen de la publicación.
-      if (version && !/^3\.0(\.|$)/.test(version)) novedades(rel.body, version);
+      // Las novedades de la 3.1 ya vienen escritas en la página; las de una versión más nueva salen de la publicación.
+      if (version && !/^3\.1(\.|$)/.test(version)) novedades(rel.body, version);
     })
     .catch(() => { /* se quedan los enlaces de la versión que trae la página */ });
 
