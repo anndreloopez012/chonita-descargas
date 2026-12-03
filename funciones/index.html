@@ -1,0 +1,1183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Todo lo que hace Chonita · funciones</title>
+  <meta name="description" content="Las funciones de Chonita, una por una y en movimiento: el notch, las tres IA, la voz, tu día, las herramientas, el agente y el teléfono. Con lo que trae la versión gratis y lo que suma Pro.">
+  <meta name="theme-color" content="#0b0710">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://anndreloopez012.github.io/chonita-descargas/funciones/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Todo lo que hace Chonita">
+  <meta property="og:description" content="Cada función de Chonita con su demostración animada, y qué trae Gratis y qué suma Pro.">
+  <meta property="og:image" content="https://anndreloopez012.github.io/chonita-descargas/assets/og.png">
+  <meta property="og:url" content="https://anndreloopez012.github.io/chonita-descargas/funciones/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icono-64.png">
+  <link rel="apple-touch-icon" href="../assets/icono-180.png">
+  <link rel="preload" href="../assets/fuentes/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/fuentes.css">
+  <link rel="stylesheet" href="../assets/mascota.css">
+  <link rel="stylesheet" href="../assets/sitio.css">
+  <link rel="stylesheet" href="../assets/funciones.css">
+</head>
+<body class="pagina-funciones">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="grano" aria-hidden="true"></div>
+
+  <header class="isla-nav" id="isla-nav">
+    <button class="isla-boton" type="button" aria-expanded="false" aria-controls="isla-menu">
+      <span class="isla-mascota" id="mascota-nav"></span>
+      <span class="isla-nombre">Chonita</span>
+      <span class="isla-punto" aria-hidden="true"></span>
+      <span class="sr">Abrir el menú</span>
+    </button>
+    <nav class="isla-menu" id="isla-menu" aria-label="Secciones">
+      <a href="../">Inicio</a>
+      <a href="./" aria-current="page">Funciones</a>
+      <a href="../#precios">Precios</a>
+      <a href="../#preguntas">Preguntas</a>
+      <a href="../#privacidad">Privacidad</a>
+      <a class="isla-descargar" href="../#descargar">Descargar</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ cabecera ============ -->
+    <section class="fx-portada">
+      <div class="fx-portada-texto">
+        <p class="sobre entra" style="--d:0">Funciones</p>
+        <h1 class="entra" style="--d:1">Todo lo que hace <em>Chonita.</em></h1>
+        <p class="bajada entra" style="--d:2">Cada función, una por una y en movimiento: qué hace, cómo se usa y si viene en la versión gratis o en Pro. Las demostraciones se mueven solas; abajo de cada una va contado lo que pasa.</p>
+        <ul class="fx-cifras entra" style="--d:3" aria-label="Resumen">
+          <li><b>24</b> funciones</li>
+          <li><b>7</b> grupos</li>
+          <li><b>3</b> IA con tu plan</li>
+        </ul>
+      </div>
+
+      <figure class="fx-escritorio entra" style="--d:3">
+        <div class="fx-pantalla" aria-hidden="true">
+          <div class="fx-pantalla-fondo"></div>
+          <div class="fx-barra"><span><i></i><b>Chonita</b></span><span id="fx-hora">9:41</span></div>
+          <div class="fx-notch" id="fx-notch">
+            <span class="fx-notch-mascota" id="fx-notch-mascota"></span>
+            <span class="fx-notch-texto" id="fx-notch-texto">Lista</span>
+            <span class="fx-notch-der" id="fx-notch-der"><i></i></span>
+          </div>
+          <div class="fx-ventana"><i></i><i></i><i></i></div>
+          <div class="fx-ventana dos"><i></i><i></i></div>
+        </div>
+        <figcaption><span class="fx-vivo"><i></i> En vivo</span> <span id="fx-notch-pie">Así se ve el notch mientras Chonita trabaja.</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ índice ============ -->
+    <nav class="fx-indice" id="fx-indice" aria-label="Grupos de funciones">
+      <div class="fx-indice-pista">
+        <a href="#donde"><span>01</span> Dónde vive</a>
+        <a href="#ias"><span>02</span> Tus tres IA</a>
+        <a href="#voz"><span>03</span> Voz</a>
+        <a href="#dia"><span>04</span> Tu día</a>
+        <a href="#herramientas"><span>05</span> Herramientas</a>
+        <a href="#agente"><span>06</span> El agente</a>
+        <a href="#contigo"><span>07</span> Contigo</a>
+      </div>
+    </nav>
+
+    <p class="fx-leyenda">
+      <span class="etq gratis">Gratis</span> viene en la versión gratis, que no vence.
+      <span class="etq pro">Pro</span> se suma con la licencia Pro, que todavía no está a la venta.
+      Hoy, en la versión 3.1, todo se puede usar sin costo. <a href="../#precios">Comparar los planes</a>
+    </p>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="donde" aria-labelledby="t-donde">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">01</p>
+        <h2 id="t-donde">Dónde vive <em>y quién te acompaña.</em></h2>
+      </header>
+
+      <!-- formas -->
+      <article class="funcion" id="formas" aria-labelledby="t-formas">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-formas">Notch, píldora o avatar</h3>
+          <p class="funcion-bajada">Chonita se acomoda a tu pantalla. En un Mac con notch se asoma ahí; en Windows, Linux o un Mac sin notch vive en una píldora arriba al centro; y si prefieres, flota como personaje por delante de todo.</p>
+          <ul class="usos">
+            <li>Abre al pasar el mouse, con <kbd>Alt</kbd><kbd>Shift</kbd><kbd>Espacio</kbd> o diciendo «Chonita…».</li>
+            <li>Cerrada te muestra a Chonita y lo que está haciendo; con un temporizador, la cuenta regresiva.</li>
+            <li>El avatar se arrastra a cualquier pantalla y se imanta a los bordes. Un clic abre el chat rápido; mantenerlo presionado, la voz.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="formas">
+          <div class="ev ev-formas" aria-hidden="true">
+            <div class="fm-barra"><i></i><span>9:41</span></div>
+            <div class="fm-notch">
+              <span class="fm-mini" data-mascota="mini"></span>
+              <span class="fm-estado">Lista</span>
+              <div class="fm-panel">
+                <p class="b-tu">¿Qué tengo hoy?</p>
+                <p class="b-ella"><span class="por verde">al instante</span>La clase a las 9 y la reunión a las 11:30.</p>
+              </div>
+            </div>
+            <div class="fm-pildora"><span class="fm-mini2" data-mascota="mini"></span><b>Lista</b></div>
+            <div class="fm-tareas"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="fm-avatar"><span data-mascota="media"></span></div>
+            <span class="fm-puntero"></span>
+            <p class="fm-sistema apila">
+              <span data-solo="0 1">macOS · notch</span>
+              <span data-solo="2">Windows y Linux · píldora</span>
+              <span data-solo="3">Avatar flotante</span>
+            </p>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2400">En un Mac con notch, Chonita se asoma ahí.</li>
+            <li data-ms="3200">Pasas el mouse y se abre en su lugar.</li>
+            <li data-ms="3000">En Windows, Linux o un Mac sin notch, vive en una píldora arriba al centro.</li>
+            <li data-ms="3600">O como avatar flotante: lo arrastras y se imanta al borde.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- personajes -->
+      <article class="funcion" id="personajes" aria-labelledby="t-personajes">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span><span class="etq pro">Pro</span></p>
+          <h3 id="t-personajes">Seis personajes, a tu gusto</h3>
+          <p class="funcion-bajada">Chonita, Orbit, Alki, Kivo, Kivi y Nimbo+. El que elijas aparece en el notch, el panel, el avatar, los avisos y el teléfono, y cambia sin reiniciar.</p>
+          <ul class="usos">
+            <li>Se elige en Chonita Switch.</li>
+            <li>Cada uno se personaliza: colores, acento, accesorios, tamaño, mirada y aura.</li>
+          </ul>
+          <p class="plan-detalle"><b>Gratis:</b> el notch, la píldora y el avatar con Chonita. <b>Pro:</b> los seis personajes y toda la personalización.</p>
+        </div>
+        <figure class="escena revelar" data-demo="personajes">
+          <div class="ev ev-pj" aria-hidden="true">
+            <div class="pj-luz"></div>
+            <span class="pj-chonita" data-mascota="grande" data-solo="0 6"></span>
+            <span class="pj-sprite" data-solo="1" style="background-image:url(../assets/personajes/orbit.webp)"></span>
+            <span class="pj-sprite" data-solo="2" style="background-image:url(../assets/personajes/alki.webp)"></span>
+            <span class="pj-sprite" data-solo="3" style="background-image:url(../assets/personajes/kivo.webp)"></span>
+            <span class="pj-sprite" data-solo="4" style="background-image:url(../assets/personajes/kivi.webp)"></span>
+            <span class="pj-sprite" data-solo="5" style="background-image:url(../assets/personajes/nimbo.webp)"></span>
+            <p class="pj-nombre apila">
+              <span data-solo="0"><b>Chonita</b>Personaje original</span>
+              <span data-solo="1"><b>Orbit</b>Con Campuslands</span>
+              <span data-solo="2"><b>Alki</b>Con ALCORE</span>
+              <span data-solo="3"><b>Kivo</b>Con KINVO</span>
+              <span data-solo="4"><b>Kivi</b>Con KINVO Express</span>
+              <span data-solo="5"><b>Nimbo+</b>Con Softplus</span>
+              <span data-solo="6"><b>Tu Chonita</b>Acento y aura a tu gusto</span>
+            </p>
+            <div class="pj-ajustes" data-solo="6">
+              <span>Acento</span><i style="--c:#ff9a6b"></i><i style="--c:#5fdca2"></i><i style="--c:#8fd0ff"></i><i style="--c:#a08cff"></i>
+            </div>
+            <div class="pj-fila">
+              <i data-foco="0 6"></i><i data-foco="1"></i><i data-foco="2"></i><i data-foco="3"></i><i data-foco="4"></i><i data-foco="5"></i>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2400">Chonita, la de siempre, viene en la versión gratis.</li>
+            <li data-ms="2000">Orbit, en colaboración con Campuslands.</li>
+            <li data-ms="2000">Alki, con ALCORE.</li>
+            <li data-ms="2000">Kivo, con KINVO.</li>
+            <li data-ms="2000">Kivi, con KINVO Express.</li>
+            <li data-ms="2000">Nimbo+, con Softplus.</li>
+            <li data-ms="3600">Cada uno se personaliza: colores, acento, accesorios, tamaño, mirada y aura.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="ias" aria-labelledby="t-ias">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">02</p>
+        <h2 id="t-ias">Tus tres IA, <em>con el plan que ya pagas.</em></h2>
+      </header>
+
+      <!-- tres IA -->
+      <article class="funcion" id="tres-ia" aria-labelledby="t-tres">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-tres">Claude, ChatGPT y Google, con relevo</h3>
+          <p class="funcion-bajada">Chonita trabaja con los programas oficiales de cada IA y la cuenta que ya tienes: Claude Code, Codex y Antigravity, sin llaves de API. Elige la que tenga plan disponible y, si una llega al límite o se le vence la sesión, sigue con la siguiente sin que pierdas el hilo.</p>
+          <ul class="usos">
+            <li>Elige tú cuando quieras: «pregúntale a Codex…», «con Gemini…».</li>
+            <li>«Pregunta a las tres» para comparar sus respuestas.</li>
+            <li>Te ayuda a instalar y conectar cada programa desde su configuración.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="tres">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--durazno)"><i></i>Chat<span>tus tres IA</span></p>
+              <div class="tr-medidores">
+                <p class="tr-m claude" style="--c:var(--claude)"><span>Claude</span><i><b></b></i><em class="apila"><s data-sale="2">queda 6 %</s><s data-en="2">sin cupo</s></em></p>
+                <p class="tr-m" style="--c:var(--codex)" data-foco="3"><span>ChatGPT</span><i><b style="--v:.38"></b></i><em>queda 38 %</em></p>
+                <p class="tr-m" style="--c:var(--agy)"><span>Google</span><i><b style="--v:.91"></b></i><em>queda 91 %</em></p>
+              </div>
+              <div class="ev-chat">
+                <p class="b-tu">Resume este contrato y dime qué revisar</p>
+                <p class="b-ella" data-en="1"><span class="por" style="--c:var(--claude)">con Claude</span><span data-teclea="1">Leyendo el contrato…</span></p>
+                <p class="aviso" data-en="2">Claude llegó al límite de su plan. Sigue ChatGPT.</p>
+                <p class="b-ella" data-en="3"><span class="por" style="--c:var(--codex)">con ChatGPT</span><span data-teclea="3">Son 12 cláusulas. Revisa la 7: la renovación es automática.</span></p>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2200">Le pides algo a Chonita.</li>
+            <li data-ms="2600">Elige la IA que tiene plan disponible: Claude.</li>
+            <li data-ms="2600">Claude llega al límite de su plan.</li>
+            <li data-ms="4200">Sigue ChatGPT, sin que pierdas el hilo.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- oficina -->
+      <article class="funcion" id="oficina" aria-labelledby="t-oficina">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-oficina">Oficina en vivo y chats sincronizados</h3>
+          <p class="funcion-bajada">Qué hace cada IA en este momento, su bitácora y cuánto plan le queda, con «Detener todo» a mano. Y sus chats, como en sus apps, para seguir donde ibas.</p>
+          <ul class="usos">
+            <li>Sigue una conversación de Claude, Codex o Antigravity, o empieza otra en un proyecto.</li>
+            <li>También desde el teléfono.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="oficina">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--verde)"><i></i>Oficina<span class="apila"><s data-sale="3">en vivo</s><s data-en="3">chats</s></span></p>
+              <div class="apila of-cuerpo">
+                <div class="of-vista" data-sale="3">
+                  <p class="of-mesa" style="--c:var(--claude)"><b>Claude</b><i></i><span class="apila"><s data-sale="1">leyendo 3 archivos</s><s data-en="1">escribiendo el resumen</s></span><u style="--v:.72"></u></p>
+                  <p class="of-mesa" style="--c:var(--codex)"><b>Codex</b><i></i><span class="apila"><s data-sale="1">preparando</s><s data-en="1">corriendo los tests</s></span><u style="--v:.38"></u></p>
+                  <p class="of-mesa quieta" style="--c:var(--agy)"><b>Antigravity</b><i></i><span>en espera</span><u style="--v:.91"></u></p>
+                  <ol class="of-bitacora" data-en="1">
+                    <li><time>09:41</time> Claude leyó propuesta.pdf</li>
+                    <li><time>09:42</time> Codex corrió las pruebas</li>
+                  </ol>
+                  <p class="of-detener" data-marca="2">Detener todo</p>
+                </div>
+                <div class="of-chats" data-en="3">
+                  <p style="--c:var(--claude)"><b>Claude</b>Propuesta para el cliente<time>hace 2 min</time></p>
+                  <p style="--c:var(--codex)"><b>Codex</b>Pruebas del API<time>hace 5 min</time></p>
+                  <p style="--c:var(--agy)"><b>Antigravity</b>Ideas para el taller<time>ayer</time></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2400">La oficina muestra qué hace cada IA en este momento.</li>
+            <li data-ms="2800">Con su bitácora y cuánto plan le queda.</li>
+            <li data-ms="2400">«Detener todo» queda siempre a mano.</li>
+            <li data-ms="3400">Y sus chats, como en sus apps, para seguir donde ibas.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="voz" aria-labelledby="t-voz">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">03</p>
+        <h2 id="t-voz">Le hablas <em>y te contesta.</em></h2>
+      </header>
+
+      <!-- dictado -->
+      <article class="funcion" id="dictado" aria-labelledby="t-dictado">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-dictado">Dictado y «Hablar ahora»</h3>
+          <p class="funcion-bajada">Chonita te entiende en tu propio equipo con whisper: el audio del dictado no se guarda ni se envía a ningún lado. Te contesta en voz alta con la voz del sistema.</p>
+          <ul class="usos">
+            <li>Pulsa «Hablar ahora» o el micrófono y dile lo que necesitas.</li>
+            <li>Se deja interrumpir: le hablas encima y calla para escucharte.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="dictado">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla dc">
+              <p class="ev-tab" style="--c:var(--rosa)"><i></i>Voz<span>en tu equipo</span></p>
+              <div class="dc-centro">
+                <span class="dc-mic" data-marca="0"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+                <span class="dc-ondas"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              </div>
+              <p class="dc-texto" data-teclea="2">Recuérdame mañana a las 9 llamar a Luis</p>
+              <p class="dc-nota" data-en="2">whisper · el audio no se guarda ni sale</p>
+              <p class="b-ella dc-respuesta" data-en="3"><span class="por verde">voz del sistema</span>Listo: mañana a las 9, llamar a Luis.</p>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2200">Pulsas «Hablar ahora».</li>
+            <li data-ms="2400">Te escucha en tu propio equipo, con whisper.</li>
+            <li data-ms="3200">Aparece lo que dijiste; el audio no se guarda ni sale.</li>
+            <li data-ms="3200">Te responde en voz alta con la voz del sistema.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- manos libres -->
+      <article class="funcion" id="manos-libres" aria-labelledby="t-manos">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-manos">Manos libres, voz natural y respuestas locales</h3>
+          <p class="funcion-bajada">Dices «Chonita…» y te escucha sin tocar nada. En cada frase toma el camino más corto: la orden se vuelve acción al momento, lo que puede responder sola lo contesta Open-Jev, el modelo que vive en tu equipo, sin gastar plan, y la IA grande entra solo cuando hace falta.</p>
+          <ul class="usos">
+            <li>Si falta un dato te lo pregunta, y lo delicado te lo confirma en voz alta.</li>
+            <li>Saludos, acuses y frases puente suenan al instante; un «ajá» no la corta.</li>
+            <li>En Mac con chip de Apple habla con voz natural; en Mac con Intel, Windows y Linux, con la voz del sistema.</li>
+            <li>Para que el modelo local responda, 16 GB de memoria. Con menos, esas respuestas las dan tus IA.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="manos">
+          <div class="ev ev-mf" aria-hidden="true">
+            <div class="mf-notch"><span data-mascota="mini" class="mf-mini"></span><span class="mf-escucha"><i></i><i></i><i></i><i></i><i></i></span><span class="mf-estado">Escuchando</span></div>
+            <ol class="mf-vias">
+              <li data-en="1" style="--c:var(--verde)"><q>Chonita, pon un temporizador de 10 minutos</q><span class="mf-via"><b>Acción directa</b>al instante</span></li>
+              <li data-en="2" style="--c:var(--durazno)"><q>¿Qué me toca después?</q><span class="mf-via"><b>Open-Jev</b>en tu equipo · sin gastar plan</span></li>
+              <li data-en="3" style="--c:var(--agy)"><q>Compara estas dos propuestas</q><span class="mf-via"><b>Tu IA</b>«Voy con eso…» mientras piensa</span></li>
+            </ol>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2400">Dices «Chonita…» y te escucha, sin tocar nada.</li>
+            <li data-ms="2600">La orden se vuelve acción al momento.</li>
+            <li data-ms="3000">Lo que puede responder sola lo contesta Open-Jev, en tu equipo, sin gastar plan.</li>
+            <li data-ms="3600">Para lo que pide pensar entra tu IA; mientras, Chonita ya te dijo que va con eso.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="dia" aria-labelledby="t-dia">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">04</p>
+        <h2 id="t-dia">Todo tu día, <em>en un solo lugar.</em></h2>
+      </header>
+
+      <!-- hoy -->
+      <article class="funcion" id="hoy" aria-labelledby="t-hoy">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-hoy">Hoy</h3>
+          <p class="funcion-bajada">El resumen de la mañana y el cierre del día: lo próximo de tu agenda y lo pendiente, en una sola vista.</p>
+          <ul class="usos">
+            <li>«¿Qué tengo hoy?» se responde al instante, sin gastar plan.</li>
+            <li>«Planea mi día con bloques de tiempo».</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="hoy">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--aviso, #ffc861)"><i></i>Hoy<span>martes</span></p>
+              <p class="hy-saludo apila"><span data-sale="3">Buenos días.</span><span data-en="3">Cierre del día.</span></p>
+              <div class="hy-lista">
+                <p data-en="1"><time>9:00</time>Clase de IA</p>
+                <p data-en="1" style="--tarde:.15s"><time>11:30</time>Reunión con el equipo</p>
+                <p data-en="2" class="hy-pend"><i data-marca="3"></i>Pagar la luz antes de las 6</p>
+                <p data-en="2" style="--tarde:.15s" class="hy-pend"><i data-marca="3"></i>Responder a Ana</p>
+              </div>
+              <p class="hy-cierre" data-en="3">Dos reuniones, dos pendientes resueltos y uno para mañana.</p>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="1800">Al empezar el día, un saludo.</li>
+            <li data-ms="2400">Lo próximo de tu agenda.</li>
+            <li data-ms="2600">Y lo que tienes pendiente.</li>
+            <li data-ms="3400">Al terminar, el cierre del día.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- rutinas -->
+      <article class="funcion" id="rutinas" aria-labelledby="t-rutinas">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-rutinas">Rutinas</h3>
+          <p class="funcion-bajada">Le dices con tus palabras qué hacer y cuándo, y Chonita lo convierte en una rutina que se dispara sola.</p>
+          <ul class="usos">
+            <li>«Los lunes a las 8, revisa mis pendientes y dime por dónde empezar».</li>
+            <li>También están en la app del teléfono.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="rutinas">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--agy)"><i></i>Rutinas<span class="apila"><s data-sale="3">lunes 7:59</s><s data-en="3">lunes 8:00</s></span></p>
+              <p class="b-tu rt-pide" data-teclea="0">Los lunes a las 8, revisa mis pendientes y dime por dónde empezar</p>
+              <div class="rt-tarjeta" data-en="1">
+                <span class="rt-cuando">Cada lunes · 8:00</span>
+                <b>Revisar pendientes</b>
+                <span>y decirte por dónde empezar</span>
+                <i class="rt-sw"></i>
+              </div>
+              <div class="apila">
+                <p class="rt-tic" data-en="2" data-sale="3"><span></span>Esperando al lunes…</p>
+                <p class="b-ella" data-en="3"><span class="por" style="--c:var(--agy)">rutina de los lunes</span>Tienes 5 pendientes. Empieza por la propuesta: vence hoy.</p>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="4200">Le dices la rutina con tus palabras.</li>
+            <li data-ms="2600">Queda como rutina, con día y hora.</li>
+            <li data-ms="2000">Llega el lunes…</li>
+            <li data-ms="3600">…y a las 8 te dice por dónde empezar.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- calendario -->
+      <article class="funcion" id="calendario" aria-labelledby="t-calendario">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span><span class="etq pro">Pro</span></p>
+          <h3 id="t-calendario">Calendario y recordatorios</h3>
+          <p class="funcion-bajada">Tu agenda del día, eventos nuevos y recordatorios que, en Mac, llegan a tu iPhone. Completas pendientes desde el notch.</p>
+          <ul class="usos">
+            <li>«Recuérdame el viernes a las 10 pagar la luz».</li>
+            <li>«Pasa la reunión de las 4 a mañana».</li>
+          </ul>
+          <p class="plan-detalle"><b>Gratis:</b> ver la agenda y crear recordatorios. <b>Pro:</b> crear y editar eventos, invitaciones y avisos inteligentes.</p>
+        </div>
+        <figure class="escena revelar" data-demo="calendario">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--codex)"><i></i>Calendario<span>esta semana</span></p>
+              <div class="cl-dias">
+                <div class="cl-dia"><b>Hoy</b>
+                  <p class="cl-ev" style="--h:0">9:00 · Clase</p>
+                  <p class="cl-ev" style="--h:1">11:30 · Equipo</p>
+                  <p class="cl-ev cl-mueve" style="--h:3" data-marca="3">16:00 · Revisión</p>
+                </div>
+                <div class="cl-dia"><b>Mañana</b>
+                  <p class="cl-ev" style="--h:1">10:00 · Llamada</p>
+                </div>
+              </div>
+              <div class="apila cl-pie">
+                <p class="b-tu" data-en="1" data-sale="3">Recuérdame el viernes a las 10 pagar la luz</p>
+                <p class="b-tu" data-en="3">Pasa la reunión de las 4 a mañana</p>
+              </div>
+              <p class="cl-recordatorio" data-en="2" data-sale="3"><i></i><span><b>Viernes 10:00</b> Pagar la luz</span><em>llega a tu iPhone</em></p>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2200">Tu agenda, a la vista.</li>
+            <li data-ms="2200">«Recuérdame el viernes a las 10 pagar la luz».</li>
+            <li data-ms="2800">El recordatorio queda creado y, en Mac, llega a tu iPhone.</li>
+            <li data-ms="3600">Con Pro también mueves y creas eventos: «pasa la reunión de las 4 a mañana».</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- correo -->
+      <article class="funcion" id="correo" aria-labelledby="t-correo">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-correo">Correo</h3>
+          <p class="funcion-bajada">Todas tus cuentas, sin pedir contraseñas: entra por la app de correo que ya usas (Mail en Mac, Outlook en Windows, Thunderbird en Linux). Clasifica en Importante, Por responder y Para leer, resume y responde en el hilo.</p>
+          <ul class="usos">
+            <li>«Resume mis correos sin leer y dime cuáles responder».</li>
+            <li>Pregúntale sobre cada correo y elige desde qué cuenta enviar.</li>
+            <li>Antes de enviar, siempre te pregunta.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="correo">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--codex)"><i></i>Correo<span>3 cuentas</span></p>
+              <p class="co-pestanas"><span data-foco="1 2 3">Importante <b>2</b></span><span>Por responder <b>3</b></span><span>Para leer <b>7</b></span></p>
+              <div class="co-lista">
+                <p><b>Luis Pérez</b>Contrato para firmar<em class="co-cat imp" data-en="1">Importante</em></p>
+                <p><b>Ana García</b>¿Seguimos el jueves?<em class="co-cat imp" data-en="1" style="--tarde:.12s">Importante</em></p>
+                <p><b>Boletín semanal</b>Lo nuevo de diciembre<em class="co-cat leer" data-en="1" style="--tarde:.24s">Para leer</em></p>
+              </div>
+              <div class="apila co-pie">
+                <p class="b-ella" data-en="2" data-sale="3"><span class="por" style="--c:var(--claude)">resumen</span>Dos importan: Luis espera tu firma y Ana pregunta por el jueves.</p>
+                <div class="co-borrador" data-en="3">
+                  <p><span>Para Ana</span>Sí, el jueves a las 10 me queda bien.</p>
+                  <p class="botones"><span>Ahora no</span><span class="si" data-marca="3">Enviar</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2200">Todas tus cuentas, en un solo lugar.</li>
+            <li data-ms="2600">Clasifica en Importante, Por responder y Para leer.</li>
+            <li data-ms="2800">Resume lo que importa.</li>
+            <li data-ms="3600">Prepara la respuesta en el hilo y te pregunta antes de enviar.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- reuniones -->
+      <article class="funcion" id="reuniones" aria-labelledby="t-reuniones">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-reuniones">Reuniones</h3>
+          <p class="funcion-bajada">Detecta la reunión, acepta o rechaza invitaciones, graba tu voz y la de la llamada y transcribe. Durante la reunión, un copiloto en vivo te responde; al terminar: resumen, nota en «Reuniones», recordatorios de tus tareas y correo a los asistentes.</p>
+          <ul class="usos">
+            <li>El audio de la reunión queda en tu equipo hasta que decidas si lo conservas; si no decides, se borra a los 7 días.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="reuniones">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--rosa)"><i class="re-rec"></i>Reunión<span data-reloj="00:00" data-reloj-desde="1" data-reloj-dir="sube">00:00</span></p>
+              <div class="apila re-cuerpo">
+                <div class="re-invita" data-sale="1">
+                  <p><b>Reunión con el equipo</b>11:30 · videollamada</p>
+                  <p class="botones"><span>Rechazar</span><span class="si">Aceptar y grabar</span></p>
+                </div>
+                <div class="re-vivo" data-en="1" data-sale="3">
+                  <p class="re-carril" style="--c:var(--durazno)"><span>Tú</span><i class="re-onda"></i></p>
+                  <p class="re-carril" style="--c:var(--agy)"><span>Llamada</span><i class="re-onda dos"></i></p>
+                  <p class="re-trans"><b>Ana:</b> el presupuesto sube si sumamos el diseño.</p>
+                  <div class="re-copiloto" data-en="2">
+                    <p class="b-tu">¿Qué dijo Ana del presupuesto?</p>
+                    <p class="b-ella"><span class="por" style="--c:var(--claude)">copiloto</span>Que sube si se suma el diseño.</p>
+                  </div>
+                </div>
+                <ul class="re-final" data-en="3">
+                  <li style="--n:0">Resumen listo</li>
+                  <li style="--n:1">Nota en «Reuniones»</li>
+                  <li style="--n:2">Recordatorios de tus tareas</li>
+                  <li style="--n:3">Correo a los asistentes, para confirmar</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2600">Detecta la reunión y te ofrece grabarla.</li>
+            <li data-ms="3000">Graba tu voz y la de la llamada, y transcribe.</li>
+            <li data-ms="3200">El copiloto en vivo responde en plena reunión.</li>
+            <li data-ms="3800">Al terminar: resumen, nota, tareas y correo a los asistentes.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- notas -->
+      <article class="funcion" id="notas" aria-labelledby="t-notas">
+        <div class="funcion-texto revelar">
+          <h3 id="t-notas">Notas</h3>
+          <p class="funcion-bajada">Apple Notes, tus bóvedas de Obsidian y Notas rápidas de Windows: busca en ellas y crea notas nuevas con lo que le dictas o escribes.</p>
+          <ul class="usos">
+            <li>«Busca en mis notas lo de la licitación».</li>
+            <li>«Crea una nota en Obsidian con estas ideas».</li>
+            <li>Tu bóveda personal queda fuera hasta que tú la habilites.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="notas">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--aviso, #ffc861)"><i></i>Notas<span>3 fuentes</span></p>
+              <p class="nt-fuentes"><span>Apple Notes</span><span>Obsidian</span><span>Notas rápidas</span></p>
+              <p class="nt-buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><span data-teclea="1">licitación</span></p>
+              <div class="apila nt-cuerpo">
+                <div class="nt-resultados" data-en="1" data-sale="2" style="--tarde:.7s">
+                  <p><b>Bases de la <mark>licitación</mark></b><span>Obsidian · Trabajo</span></p>
+                  <p><b>Fechas de la <mark>licitación</mark></b><span>Apple Notes</span></p>
+                </div>
+                <div class="nt-nueva" data-en="2">
+                  <p class="nt-titulo">Ideas del taller <span>nueva · Obsidian</span></p>
+                  <i></i><i></i><i></i>
+                </div>
+              </div>
+              <p class="nt-candado" data-en="3"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Bóveda personal · fuera hasta que la habilites</p>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2000">Apple Notes, Obsidian y Notas rápidas de Windows.</li>
+            <li data-ms="3000">«Busca en mis notas lo de la licitación».</li>
+            <li data-ms="3000">«Crea una nota en Obsidian con estas ideas».</li>
+            <li data-ms="3000">Tu bóveda personal queda fuera hasta que tú la habilites.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="herramientas" aria-labelledby="t-herramientas">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">05</p>
+        <h2 id="t-herramientas">Herramientas <em>que usas a diario.</em></h2>
+      </header>
+
+      <!-- portapapeles -->
+      <article class="funcion" id="portapapeles" aria-labelledby="t-portapapeles">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-portapapeles">Portapapeles con historial</h3>
+          <p class="funcion-bajada">Cada cosa que copias queda como tarjeta, con la app de donde vino: texto, enlaces, imágenes, archivos, código y colores.</p>
+          <ul class="usos">
+            <li>Busca y filtra por tipo; arrastra a un tablero propio para guardarlo.</li>
+            <li>Doble clic o Enter lo pega en la app que estabas usando.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="portapapeles">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--durazno)"><i></i>Portapapeles<span class="pp-buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><em data-teclea="2">contrato</em></span></p>
+              <p class="pp-filtros"><span data-foco="0 1">Todo</span><span>Texto</span><span>Enlaces</span><span>Imágenes</span><span data-foco="2 3">Archivos</span><span>Código</span><span>Colores</span></p>
+              <div class="pp-tarjetas">
+                <p class="pp-t" style="--n:0"><em>Texto · Notas</em><b>Propuesta final, versión 3</b></p>
+                <p class="pp-t pp-link" style="--n:1"><em>Enlace · Navegador</em><b>kinvo.app/precios</b></p>
+                <p class="pp-t pp-color" style="--n:2"><em>Color · Diseño</em><i></i><b>#FF9A6B</b></p>
+                <p class="pp-t pp-code" style="--n:3"><em>Código · Terminal</em><b>npm run verificar</b></p>
+                <p class="pp-t pp-archivo" style="--n:4"><em>Archivo · Finder</em><b>Contrato de servicios.pdf</b></p>
+              </div>
+              <p class="pp-pegado" data-en="3">Pegado en Word</p>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2600">Cada cosa que copias queda como tarjeta, con la app de donde vino.</li>
+            <li data-ms="2400">Texto, enlaces, imágenes, archivos, código y colores.</li>
+            <li data-ms="2800">Buscas y filtras por tipo.</li>
+            <li data-ms="2800">Doble clic y se pega en la app que estabas usando.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- capturas -->
+      <article class="funcion" id="capturas" aria-labelledby="t-capturas">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span><span class="etq pro">Pro</span></p>
+          <h3 id="t-capturas">Capturas y grabación</h3>
+          <p class="funcion-bajada">Una zona, una ventana o la pantalla. Con el editor anotas con flechas y pasos numerados; también capturas una página larga con scroll, grabas la pantalla y exportas a MP4 o GIF.</p>
+          <p class="plan-detalle"><b>Gratis:</b> zona, ventana y pantalla. <b>Pro:</b> grabación de pantalla, editor, página larga, MP4 y GIF.</p>
+        </div>
+        <figure class="escena revelar" data-demo="capturas">
+          <div class="ev ev-cap" aria-hidden="true">
+            <div class="cp-ventana">
+              <p class="cp-titulo"><i></i><i></i><i></i></p>
+              <div class="cp-pagina"><b></b><i></i><i></i><i class="corta"></i><span></span><span></span></div>
+            </div>
+            <div class="cp-sel" data-en="1"></div>
+            <div class="cp-flash" data-en="1"></div>
+            <svg class="cp-flecha" viewBox="0 0 200 120" data-en="2"><path d="M30 100 C 70 90, 110 70, 132 40"/><path d="M118 40 L133 38 L131 54"/></svg>
+            <span class="cp-paso uno" data-en="2">1</span>
+            <span class="cp-paso dos" data-en="2" style="--tarde:.3s">2</span>
+            <p class="cp-barra">
+              <span data-foco="0 1">Zona</span><span>Ventana</span><span>Pantalla</span><span class="pro">Página larga</span><span class="pro rec" data-foco="3">Grabar</span>
+            </p>
+            <p class="cp-exporta" data-en="3"><span>MP4</span><span>GIF</span></p>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2000">Eliges qué capturar: una zona, una ventana o la pantalla.</li>
+            <li data-ms="2400">Arrastras y queda capturada.</li>
+            <li data-ms="3000">Con Pro la anotas en el editor con flechas y pasos numerados.</li>
+            <li data-ms="3200">Con Pro también grabas la pantalla y exportas a MP4 o GIF.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- extras -->
+      <article class="funcion" id="extras" aria-labelledby="t-extras">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-extras">Temporizadores, Pomodoro y enfoque</h3>
+          <p class="funcion-bajada">Se ponen al instante, sin gastar plan, y la cuenta regresiva se queda en el notch mientras sigues trabajando.</p>
+          <ul class="usos">
+            <li>«Pon un temporizador de 25 minutos».</li>
+            <li>Pomodoro con sus fases y sesiones de enfoque.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="extras">
+          <div class="ev ev-tm" aria-hidden="true">
+            <div class="tm-notch"><span data-mascota="mini" class="tm-mini"></span><span class="tm-reloj" data-reloj="25:00" data-reloj-desde="2">25:00</span></div>
+            <p class="b-tu tm-pide" data-sale="1">Pon un temporizador de 25 minutos</p>
+            <div class="tm-anillo" data-en="1">
+              <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="tm-avance" cx="60" cy="60" r="52"/></svg>
+              <p><b data-reloj="25:00" data-reloj-desde="2">25:00</b><span>Enfoque</span></p>
+            </div>
+            <p class="tm-fases" data-en="3"><span class="ahora">Enfoque</span><i></i><span>Descanso</span><i></i><span>Enfoque</span></p>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2200">«Pon un temporizador de 25 minutos».</li>
+            <li data-ms="1600">Listo al instante, sin gastar plan.</li>
+            <li data-ms="3600">La cuenta regresiva se queda en el notch.</li>
+            <li data-ms="3200">Con Pomodoro, las fases de enfoque y descanso se suceden solas.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- consumo -->
+      <article class="funcion" id="consumo" aria-labelledby="t-consumo">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-consumo">Consumo e historial</h3>
+          <p class="funcion-bajada">Cuánto plan te queda en cada IA, con cifras reales de cada plan y no estimaciones, y cuánto usas cada una. Si quieres, a la vista en la barra. En el historial, todo lo que pediste y lo que Chonita hizo.</p>
+          <ul class="usos">
+            <li>«¿Cuánto me queda de Claude esta semana?»</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="consumo">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--verde)"><i></i><span class="apila"><s data-sale="3">Consumo</s><s data-en="3">Historial</s></span><span class="cs-barra" data-en="2"><i></i>72 %</span></p>
+              <div class="apila cs-cuerpo">
+                <div data-sale="3">
+                  <p class="tr-m" style="--c:var(--claude)"><span>Claude</span><i><b style="--v:.72"></b></i><em>queda 72 %</em></p>
+                  <p class="tr-m" style="--c:var(--codex)"><span>ChatGPT</span><i><b style="--v:.38"></b></i><em>queda 38 %</em></p>
+                  <p class="tr-m" style="--c:var(--agy)"><span>Google</span><i><b style="--v:.91"></b></i><em>queda 91 %</em></p>
+                  <div class="cs-uso" data-en="1">
+                    <p>Cuánto usas cada una</p>
+                    <i style="--c:var(--claude); --v:54"></i><i style="--c:var(--codex); --v:30"></i><i style="--c:var(--agy); --v:16"></i>
+                  </div>
+                </div>
+                <ol class="cs-historial" data-en="3">
+                  <li><time>09:12</time><b>Pediste</b>Resume mis correos sin leer</li>
+                  <li><time>09:12</time><b>Claude</b>Resumió 12 correos</li>
+                  <li><time>09:14</time><b>Chonita</b>Envió la respuesta a Ana, tras confirmar</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2600">Cuánto plan te queda en cada IA, con cifras reales.</li>
+            <li data-ms="2400">Cuánto usas cada una.</li>
+            <li data-ms="2400">Si quieres, a la vista en la barra.</li>
+            <li data-ms="3400">Y en el historial, todo lo que pediste y lo que Chonita hizo.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- switch -->
+      <article class="funcion" id="switch" aria-labelledby="t-switch">
+        <div class="funcion-texto revelar">
+          <h3 id="t-switch">Chonita Switch</h3>
+          <p class="funcion-bajada">Desde su ícono en la barra de menú: interruptores rápidos del sistema, los accesos a las herramientas de equipo y toda la configuración en un solo lugar.</p>
+          <ul class="usos">
+            <li>Mantener encendida, archivos ocultos, modo oscuro, silenciar y más, en un toque, desde la paleta o por voz.</li>
+            <li>Lo que no se puede deshacer, como vaciar la papelera, siempre se confirma.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="switch">
+          <div class="ev ev-sw" aria-hidden="true">
+            <div class="sw-barra"><span>Archivo Edición Ver</span><span class="sw-iconos"><i></i><i></i><img src="../assets/icono-64.png" width="16" height="16" alt="" data-marca="0"><span>9:41</span></span></div>
+            <div class="sw-pop" data-en="1">
+              <p class="sw-seg"><span data-foco="1 2">Switch</span><span data-foco="3">Accesos</span><span>Voz e IA</span><span>Ajustes</span></p>
+              <div class="apila">
+                <div class="sw-lista" data-sale="3">
+                  <p><i class="on"></i>Mantener encendida</p>
+                  <p><i class="cambia"></i>Archivos ocultos</p>
+                  <p><i class="cambia"></i>Modo oscuro</p>
+                  <p><i></i>Silenciar</p>
+                  <p class="sw-limpiar">Vaciar papelera<span>Limpiar</span></p>
+                </div>
+                <div class="sw-accesos" data-en="3">
+                  <p>Rendimiento, RAM y disco<span>Abrir</span></p>
+                  <p>Puertos ocupados<span>Abrir</span></p>
+                  <p>Batería y límite de carga<span>Abrir</span></p>
+                  <p>Desinstalador de apps<span>Abrir</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="1800">Su ícono vive en la barra de menú.</li>
+            <li data-ms="2000">Un clic y se abre Chonita Switch.</li>
+            <li data-ms="2800">Interruptores rápidos del sistema, en un toque.</li>
+            <li data-ms="3000">En Accesos, las herramientas de equipo y sistema.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- equipo -->
+      <article class="funcion" id="equipo" aria-labelledby="t-equipo">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span><span class="etq pro">Pro</span></p>
+          <h3 id="t-equipo">Equipo y sistema</h3>
+          <p class="funcion-bajada">Rendimiento, memoria y disco; puertos ocupados y apps abiertas; la batería con su salud y su límite de carga; y un desinstalador que no deja restos. Se abren en su propia ventana desde Chonita Switch.</p>
+          <ul class="usos">
+            <li>El límite de carga recomendado es 80 %.</li>
+          </ul>
+          <p class="plan-detalle"><b>Gratis:</b> rendimiento y batería, solo lectura. <b>Pro:</b> todo, con acciones.</p>
+        </div>
+        <figure class="escena revelar" data-demo="equipo">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla eq">
+              <p class="ev-tab" style="--c:var(--verde)"><i></i>Equipo y sistema<span>tu equipo</span></p>
+              <div class="eq-grilla">
+                <div class="eq-t" data-foco="0">
+                  <p>Rendimiento</p>
+                  <p class="eq-barra"><span>CPU</span><i><b class="cpu"></b></i></p>
+                  <p class="eq-barra"><span>RAM</span><i><b class="ram"></b></i></p>
+                  <p class="eq-barra"><span>Disco</span><i><b class="disco"></b></i></p>
+                </div>
+                <div class="eq-t" data-foco="1">
+                  <p>Puertos</p>
+                  <p class="eq-puerto"><b>3000</b>node<span data-en="1">Cerrar</span></p>
+                  <p class="eq-puerto"><b>5432</b>postgres</p>
+                  <p class="eq-puerto"><b>1337</b>strapi</p>
+                </div>
+                <div class="eq-t" data-foco="2">
+                  <p>Batería</p>
+                  <div class="eq-bateria"><i></i><span></span></div>
+                </div>
+                <div class="eq-t" data-foco="3">
+                  <p>Desinstalar</p>
+                  <p class="eq-app"><b>Editor de video</b>la app y sus restos</p>
+                  <p class="eq-boton" data-marca="3">Desinstalar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2600">Rendimiento, memoria y disco, en vivo.</li>
+            <li data-ms="2600">Qué ocupa cada puerto, y cerrarlo.</li>
+            <li data-ms="2600">La batería, con su salud y su límite de carga.</li>
+            <li data-ms="2600">Desinstalar apps sin dejar restos.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="agente" aria-labelledby="t-agente">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">06</p>
+        <h2 id="t-agente">Un agente <em>que hace, no solo responde.</em></h2>
+      </header>
+
+      <!-- control -->
+      <article class="funcion" id="control" aria-labelledby="t-control">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span><span class="etq pro">Pro</span></p>
+          <h3 id="t-control">Controla tu equipo</h3>
+          <p class="funcion-bajada">Apps, archivos, comandos, botones y menús de cualquier app, ventanas lado a lado y la página del navegador. Lo delicado siempre se confirma, con un botón o diciendo «sí».</p>
+          <ul class="usos">
+            <li>«Abre Spotify y pon música» · «Bloquea la pantalla».</li>
+            <li>«Busca el PDF del contrato que bajé ayer y resúmelo».</li>
+            <li>Suelta un archivo en el notch y pide algo con él.</li>
+          </ul>
+          <p class="plan-detalle"><b>Gratis:</b> las herramientas básicas: apps, archivos, volumen y sistema. <b>Pro:</b> Git, GitHub, Docker, Office, VS Code, terminales, servidores, macros y video.</p>
+        </div>
+        <figure class="escena revelar" data-demo="control">
+          <div class="ev ev-ct" aria-hidden="true">
+            <div class="ct-ventana a"><p><i></i><i></i><i></i><b>Notas</b></p><span></span><span></span><span class="corta"></span></div>
+            <div class="ct-ventana b"><p><i></i><i></i><i></i><b>Navegador</b></p><span></span><span class="corta"></span><span></span></div>
+            <div class="ct-isla">
+              <div class="apila">
+                <p class="b-tu" data-sale="2"><span data-teclea="0">Pon el navegador y mis notas lado a lado</span></p>
+                <p class="b-tu" data-en="2"><span>Vacía la papelera</span></p>
+              </div>
+              <div class="apila ct-resp">
+                <p class="ct-hecho" data-en="1" data-sale="2"><i></i>Listo, lado a lado.</p>
+                <div class="ct-confirma" data-en="2" data-sale="3">
+                  <p>¿Vacío la papelera? No se puede deshacer.</p>
+                  <p class="botones"><span>No</span><span class="si">Vaciar</span></p>
+                </div>
+                <p class="ct-hecho" data-en="3"><i></i>Papelera vacía.</p>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="3200">Le pides acomodar tus ventanas.</li>
+            <li data-ms="2600">Las pone lado a lado.</li>
+            <li data-ms="3000">Lo delicado te lo confirma antes.</li>
+            <li data-ms="2400">Y solo lo hace cuando dices que sí.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- poderes -->
+      <article class="funcion" id="poderes" aria-labelledby="t-poderes">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-poderes">Poderes dentro de tus apps</h3>
+          <p class="funcion-bajada">Chonita sabe qué app tienes al frente y qué documento, proyecto o chat está abierto. Así, «esto», «aquí» y «el documento» se aplican a lo que estás usando.</p>
+          <ul class="usos">
+            <li><b>Oficina:</b> Word, Excel y PowerPoint.</li>
+            <li><b>Código:</b> VS Code, Ghostty, Terminal y Warp.</li>
+            <li><b>Desarrollo:</b> Git, GitHub, Docker, Postman y Xcode.</li>
+            <li><b>Comunicación, docencia y red:</b> WhatsApp, Discord, Screen Studio, draw.io, Obsidian, VPN y AnyDesk.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="poderes">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--codex)"><i></i><span class="apila"><s data-solo="0 1">VS Code · api-usuarios</s><s data-solo="2">PowerPoint · Agentes</s><s data-solo="3">Terminal · git</s></span><span>al frente</span></p>
+              <div class="apila pd-cuerpo">
+                <div class="pd-codigo" data-solo="0 1">
+                  <p class="b-tu" data-en="1">Corre los tests en la terminal</p>
+                  <pre class="pd-term" data-en="1" style="--tarde:.5s"><span>$ npm test</span><span class="ok">todas las pruebas pasaron</span></pre>
+                </div>
+                <div class="pd-ppt" data-solo="2">
+                  <p class="b-tu">Arma 5 diapositivas sobre agentes</p>
+                  <p class="pd-slides"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i></p>
+                </div>
+                <div class="pd-git" data-solo="3">
+                  <p class="b-tu">Haz commit y sincroniza con dev y main</p>
+                  <div class="ct-confirma">
+                    <p>¿Hago push a dev y main?</p>
+                    <p class="botones"><span>No</span><span class="si">Hacer push</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2200">Sabe qué app tienes al frente y qué tienes abierto.</li>
+            <li data-ms="3000">«Corre los tests en la terminal»: lo hace en la tuya.</li>
+            <li data-ms="3000">En PowerPoint: «Arma 5 diapositivas sobre agentes».</li>
+            <li data-ms="3000">Hacer push siempre te lo pregunta antes.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- memoria -->
+      <article class="funcion" id="memoria" aria-labelledby="t-memoria">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-memoria">Memoria</h3>
+          <p class="funcion-bajada">Si tienes Obsidian, tus bóvedas se dibujan como sistemas que giran, con sus notas, los agentes que las usan y sus skills. Toca cualquiera para ver su ficha o abrir la nota en Obsidian.</p>
+          <ul class="usos">
+            <li>Al entrar en Memoria el panel crece, y vuelve a su tamaño al salir.</li>
+            <li>La barra busca al instante en notas, agentes y skills y los ilumina en la galaxia.</li>
+            <li>«Preguntar a tu IA» responde con lo que encontró, solo cuando lo pides.</li>
+            <li>Todo es de solo lectura, y tu bóveda personal queda fuera hasta que la habilites.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="memoria">
+          <div class="ev ev-mm" aria-hidden="true">
+            <div class="mm-panel">
+              <p class="ev-tab" style="--c:var(--agy)"><i></i>Memoria<span class="mm-buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><em data-teclea="2">contabilidad</em></span></p>
+              <svg class="mm-galaxia" viewBox="0 0 400 220">
+                <g class="mm-puentes"><path d="M128 120 Q 210 70 292 92"/><path d="M128 120 Q 220 170 300 172"/></g>
+                <defs>
+                  <radialGradient id="mm-a" cx="40%" cy="35%"><stop offset="0" stop-color="#d9ceff"/><stop offset=".45" stop-color="#a08cff" stop-opacity=".55"/><stop offset="1" stop-color="#a08cff" stop-opacity=".05"/></radialGradient>
+                  <radialGradient id="mm-b" cx="40%" cy="35%"><stop offset="0" stop-color="#ffe2cc"/><stop offset=".45" stop-color="#ff9a6b" stop-opacity=".55"/><stop offset="1" stop-color="#ff9a6b" stop-opacity=".05"/></radialGradient>
+                  <radialGradient id="mm-c" cx="40%" cy="35%"><stop offset="0" stop-color="#e3f4ff"/><stop offset=".45" stop-color="#8fd0ff" stop-opacity=".55"/><stop offset="1" stop-color="#8fd0ff" stop-opacity=".05"/></radialGradient>
+                </defs>
+                <g class="mm-sis a"><circle class="mm-anillo" cx="128" cy="120" r="44"/><circle class="mm-esfera" cx="128" cy="120" r="26" fill="url(#mm-a)"/><g class="mm-gira"><circle cx="128" cy="82" r="2.2"/><circle cx="162" cy="134" r="1.8"/><circle cx="98" cy="146" r="2"/><circle cx="96" cy="100" r="1.5"/><circle cx="158" cy="98" r="1.4"/><circle cx="140" cy="158" r="1.6"/><circle cx="112" cy="160" r="1.2"/><circle cx="170" cy="118" r="1.2"/></g></g>
+                <g class="mm-sis b"><circle class="mm-anillo" cx="292" cy="92" r="34"/><circle class="mm-esfera" cx="292" cy="92" r="19" fill="url(#mm-b)"/><g class="mm-gira"><circle cx="292" cy="63" r="1.8"/><circle cx="318" cy="102" r="1.6"/><circle cx="268" cy="108" r="1.8"/><circle cx="314" cy="74" r="1.2"/><circle cx="270" cy="76" r="1.2"/></g></g>
+                <g class="mm-sis c"><circle class="mm-anillo" cx="300" cy="176" r="24"/><circle class="mm-esfera" cx="300" cy="176" r="13" fill="url(#mm-c)"/><g class="mm-gira"><circle cx="300" cy="156" r="1.5"/><circle cx="318" cy="182" r="1.3"/><circle cx="284" cy="190" r="1.3"/></g></g>
+                <g class="mm-agentes"><rect x="62" y="70" width="10" height="10" rx="3"/><rect x="58" y="150" width="10" height="10" rx="3"/><rect x="178" y="62" width="10" height="10" rx="3" class="elegido"/><rect x="186" y="160" width="10" height="10" rx="3"/><rect x="236" y="120" width="10" height="10" rx="3"/></g>
+                <g class="mm-skills"><path d="M188 67 L 214 40 M188 67 L 222 54 M188 67 L 218 72"/><circle cx="214" cy="40" r="2.6"/><circle cx="222" cy="54" r="2.6"/><circle cx="218" cy="72" r="2.6"/></g>
+              </svg>
+              <div class="mm-ficha" data-en="3">
+                <p><b>Agente de contabilidad</b>2 bóvedas · 3 skills</p>
+                <p class="mm-preguntar">Preguntar a tu IA</p>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2400">Al entrar en Memoria, el panel crece para explorar.</li>
+            <li data-ms="2800">Cada bóveda gira con sus notas, rodeada de los agentes que la usan y sus skills.</li>
+            <li data-ms="3000">La barra busca al instante y lo ilumina en la galaxia.</li>
+            <li data-ms="3200">«Preguntar a tu IA» responde con lo encontrado, solo cuando lo pides.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- mcp -->
+      <article class="funcion" id="conexiones" aria-labelledby="t-mcp">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-mcp">Conexiones MCP y tus apps</h3>
+          <p class="funcion-bajada">Chonita trae su propio servidor MCP: tus IA llegan por él a sus herramientas, y cada llamada pasa por la app, que confirma lo delicado y lo anota en el historial. Además conectas KINVO, Radar Público, Marketing IA u otro servidor MCP.</p>
+          <ul class="usos">
+            <li>Tus IA las usan cuando lo pides.</li>
+            <li>Cada conexión se aprueba, y nada se escribe en otra app sin tu aprobación.</li>
+            <li>Sus llaves se guardan cifradas y nunca vuelven a la pantalla.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="mcp">
+          <div class="ev ev-mc" aria-hidden="true">
+            <svg class="mc-lineas" viewBox="0 0 400 240" preserveAspectRatio="none">
+              <path class="ia" d="M92 52 C 150 52, 150 120, 200 120"/>
+              <path class="ia" d="M92 120 L 200 120"/>
+              <path class="ia" d="M92 188 C 150 188, 150 120, 200 120"/>
+              <path class="app" d="M200 120 C 250 120, 250 40, 308 40"/>
+              <path class="app" d="M200 120 C 250 120, 250 94, 308 94"/>
+              <path class="app" d="M200 120 C 250 120, 250 148, 308 148"/>
+              <path class="app" d="M200 120 C 250 120, 250 202, 308 202"/>
+              <path class="viaje" d="M92 52 C 150 52, 150 120, 200 120 C 250 120, 250 40, 308 40"/>
+            </svg>
+            <ul class="mc-ias">
+              <li style="--c:var(--claude)" data-foco="2 3">Claude</li>
+              <li style="--c:var(--codex)">Codex</li>
+              <li style="--c:var(--agy)">Antigravity</li>
+            </ul>
+            <p class="mc-centro"><img src="../assets/icono-64.png" width="40" height="40" alt=""><span>MCP de Chonita</span></p>
+            <ul class="mc-apps">
+              <li data-en="1" data-foco="2 3">KINVO</li>
+              <li data-en="1" style="--tarde:.1s">Radar Público</li>
+              <li data-en="1" style="--tarde:.2s">Marketing IA</li>
+              <li data-en="1" style="--tarde:.3s">Otro MCP</li>
+            </ul>
+            <div class="mc-aprobar" data-en="3">
+              <p>Claude quiere crear una cotización en KINVO.</p>
+              <p class="botones"><span>No</span><span class="si">Aprobar</span></p>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2600">Tus IA llegan a las herramientas de Chonita por su propio MCP.</li>
+            <li data-ms="2600">Conectas KINVO, Radar Público, Marketing IA u otro servidor MCP.</li>
+            <li data-ms="2600">Tus IA las usan cuando lo pides.</li>
+            <li data-ms="3400">Nada se escribe en otra app sin tu aprobación.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- =================================================================== -->
+    <section class="fx-grupo" id="contigo" aria-labelledby="t-contigo">
+      <header class="fx-grupo-cabeza revelar">
+        <p class="fx-num">07</p>
+        <h2 id="t-contigo">Contigo, <em>también fuera del escritorio.</em></h2>
+      </header>
+
+      <!-- móvil -->
+      <article class="funcion" id="telefono" aria-labelledby="t-movil">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq pro">Pro</span></p>
+          <h3 id="t-movil">La app del teléfono</h3>
+          <p class="funcion-bajada">Chonita móvil se vincula con un QR y se agrega a la pantalla de inicio como una app. Lo que Chonita te pregunta en el equipo, también lo contestas desde aquí.</p>
+          <ul class="usos">
+            <li>El código vale una sola vez y vence a los 5 minutos.</li>
+            <li>Decisiones y permisos de tus IA como tarjeta: respondes con un botón o deslizando.</li>
+            <li>Pídele, también con voz: acción directa, respuesta local o IA.</li>
+            <li>Controlar el equipo, ver la pantalla y traer archivos vienen apagados hasta que tú los enciendas.</li>
+            <li>Calendario, recordatorios, notas, rutinas, reuniones, portapapeles y avisos discretos.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="movil">
+          <div class="ev ev-mv" aria-hidden="true">
+            <div class="mv-qr" data-sale="1">
+              <p class="mv-qr-codigo"><i></i></p>
+              <p><b>Vincular</b>vale una vez · vence en 5 min</p>
+            </div>
+            <div class="mv-equipo" data-en="1">
+              <span data-mascota="media" class="mv-mascota"></span>
+              <p>Equipo vinculado</p>
+            </div>
+            <div class="mv-tel">
+              <div class="mv-isla"></div>
+              <div class="apila mv-pantalla">
+                <div class="mv-escaneo" data-solo="0"><i></i></div>
+                <div class="mv-decision" data-solo="1">
+                  <p class="mv-cab">Decisiones</p>
+                  <div class="mv-card"><b>Codex</b><p>Pide permiso para leer una nota.</p><p class="botones"><span>Denegar</span><span class="si">Permitir esta vez</span></p></div>
+                </div>
+                <div class="mv-pidele" data-solo="2">
+                  <p class="mv-cab">Pídele</p>
+                  <p class="b-tu">¿Qué tengo hoy?</p>
+                  <p class="b-ella"><span class="por verde">al instante</span>La clase a las 9 y la reunión a las 11:30.</p>
+                  <span class="mv-mic"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+                </div>
+                <div class="mv-hoy" data-solo="3">
+                  <p class="mv-cab">Hoy</p>
+                  <p class="mv-tiles"><span>Equipo</span><span>Agenda</span><span>Notas</span><span>Rutinas</span><span>Reuniones</span><span>Avisos</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2800">Escaneas el QR desde el vistazo del notch.</li>
+            <li data-ms="3000">Las decisiones de tus IA llegan como tarjeta.</li>
+            <li data-ms="3000">Pídele, también con voz.</li>
+            <li data-ms="2800">Y tu día completo, en el bolsillo.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+
+      <!-- al día -->
+      <article class="funcion" id="al-dia" aria-labelledby="t-aldia">
+        <div class="funcion-texto revelar">
+          <p class="etqs"><span class="etq gratis">Gratis</span></p>
+          <h3 id="t-aldia">Se prepara sola y te avisa de lo nuevo</h3>
+          <p class="funcion-bajada">Al primer arranque ofrece instalar lo necesario con un solo sí: el dictado, el modelo que responde en tu equipo y, en Mac con chip de Apple, la voz natural. Después, revisa si hay una versión nueva.</p>
+          <ul class="usos">
+            <li>Ves cada pieza con su tamaño y su licencia, y puedes elegir o dejarlo para después.</li>
+            <li>Se instala mientras sigues usando Chonita, y lo pausas en Configuración → Componentes.</li>
+            <li>Al abrirse y cada 6 horas revisa si hay versión nueva; no instala nada sin que tú lo decidas.</li>
+          </ul>
+        </div>
+        <figure class="escena revelar" data-demo="aldia">
+          <div class="ev" aria-hidden="true">
+            <div class="ev-isla">
+              <p class="ev-tab" style="--c:var(--durazno)"><i></i>Preparando a Chonita<span>unos 6 GB</span></p>
+              <p class="ad-todo"><i class="rt-sw"></i>Instalar todo lo necesario</p>
+              <div class="ad-piezas">
+                <p style="--n:0"><b>Dictado</b><span>whisper</span><i><u></u></i></p>
+                <p style="--n:1"><b>Modelo local</b><span>Open-Jev</span><i><u></u></i></p>
+                <p style="--n:2"><b>Voz natural</b><span>Mac con chip de Apple</span><i><u></u></i></p>
+              </div>
+              <p class="ad-sigue" data-en="1">Puedes seguir usando Chonita mientras tanto.</p>
+              <div class="ad-version" data-en="3">
+                <p><b>Hay una versión nueva</b>Tú decides cuándo.</p>
+                <span class="si" data-marca="3">Descargar</span>
+              </div>
+            </div>
+          </div>
+          <figcaption class="guion-caja"><ol class="guion">
+            <li data-ms="2400">Al primer arranque te ofrece instalar lo necesario con un solo sí.</li>
+            <li data-ms="3800">Se instala mientras sigues usando Chonita.</li>
+            <li data-ms="2000">Listo para entenderte sin internet.</li>
+            <li data-ms="3200">Y cuando hay versión nueva, te avisa con un botón.</li>
+          </ol></figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- ============ detalles ============ -->
+    <section class="seccion fx-detalles" aria-labelledby="t-detalles">
+      <div class="encabezado revelar">
+        <p class="sobre">Y los detalles</p>
+        <h2 id="t-detalles">Lo pequeño <em>también cuenta.</em></h2>
+      </div>
+      <ul class="fx-detalles-lista">
+        <li class="revelar"><b>¿Qué hay en mi pantalla?</b>Le preguntas por lo que estás viendo.</li>
+        <li class="revelar"><b>Texto seleccionado</b>Seleccionas un texto, pulsas <kbd>Alt</kbd><kbd>Shift</kbd><kbd>S</kbd> y eliges qué hacer, como traducir.</li>
+        <li class="revelar"><b>Suelta archivos en el notch</b>Y le pides algo con ellos.</li>
+        <li class="revelar"><b>Música de cualquier navegador</b>Qué suena, pausa y siguiente, también con YouTube o Spotify web.</li>
+        <li class="revelar"><b>Skills y agentes</b>«Con el agente de contabilidad revisa este Excel».</li>
+        <li class="revelar"><b>Pregunta a las tres</b>Compara lo que responde cada IA, lado a lado.</li>
+      </ul>
+    </section>
+
+    <!-- ============ cierre ============ -->
+    <section class="seccion fx-cierre" aria-labelledby="t-cierre">
+      <div class="fx-cierre-caja revelar">
+        <span class="fx-cierre-mascota" id="mascota-cierre" aria-hidden="true"></span>
+        <h2 id="t-cierre">Llévatela. <em>Es gratis.</em></h2>
+        <p>Para Mac, Windows y Linux. La versión gratis no vence; Pro es opcional y se paga una sola vez cuando abra la venta.</p>
+        <div class="acciones">
+          <a class="boton boton-principal" href="../#descargar"><span><b>Descargar Chonita</b><small>elige tu equipo</small></span></a>
+          <a class="boton boton-secundario" href="../#precios"><span><b>Ver precios</b><small>Gratis y Pro, área por área</small></span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-mascota" id="mascota-pie" aria-hidden="true"></div>
+    <p class="pie-marca">Chonita</p>
+    <p class="pie-texto">Tu agente de escritorio. Hecha con cariño por Andre Lopez.</p>
+    <nav class="pie-enlaces" aria-label="Enlaces">
+      <a href="../#descargar">Descargar</a>
+      <a href="./" aria-current="page">Funciones</a>
+      <a href="../#precios">Precios</a>
+      <a href="https://github.com/anndreloopez012/chonita-descargas/releases">Versiones</a>
+      <a href="https://github.com/anndreloopez012/chonita-descargas">Repositorio</a>
+    </nav>
+    <nav class="pie-legal" aria-label="Documentos legales">
+      <a href="../terminos/">Términos de uso</a>
+      <a href="../licencia-pro/">Venta y licencia Pro</a>
+      <a href="../licencia-pro/#reembolsos">Reembolsos</a>
+      <a href="../privacidad/">Privacidad</a>
+      <a href="../cookies/">Cookies</a>
+      <a href="../terceros/">Licencias y marcas</a>
+      <a href="../contacto/">Contacto y soporte</a>
+    </nav>
+    <p class="pie-marcas">Claude, ChatGPT, Codex, Google, Gemini, Antigravity, Obsidian, Apple, Mac, macOS, iPhone, Windows, Linux y las demás marcas que se mencionan son de sus respectivos dueños. Chonita es un proyecto independiente: no está afiliado a ellos ni cuenta con su patrocinio.</p>
+  </footer>
+
+  <script src="../assets/mascota.js"></script>
+  <script src="../assets/funciones.js"></script>
+</body>
+</html>

@@ -75,6 +75,30 @@
   }
   $$('.revelar').forEach((n) => vigia.observe(n));
 
+  // ---------------- el bento se mueve un momento ----------------
+  // Cada caja hace su animación al entrar en pantalla (en cascada) y otra vez al pasar el mouse.
+  if (!reducido) {
+    const animar = (caja, retraso = 0) => {
+      if (caja.dataset.animando) return;
+      caja.dataset.animando = '1';
+      setTimeout(() => {
+        caja.classList.remove('anima');
+        void caja.offsetWidth;
+        caja.classList.add('anima');
+        setTimeout(() => { caja.classList.remove('anima'); delete caja.dataset.animando; }, 2900);
+      }, retraso);
+    };
+    const cajas = $$('.bento .caja');
+    const vigiaBento = new IntersectionObserver((entradas) => {
+      for (const e of entradas) {
+        if (!e.isIntersecting) continue;
+        vigiaBento.unobserve(e.target);
+        animar(e.target, 450 + (cajas.indexOf(e.target) % 3) * 140);
+      }
+    }, { threshold: 0.6 });
+    cajas.forEach((c) => { vigiaBento.observe(c); c.addEventListener('mouseenter', () => animar(c)); });
+  }
+
   // ---------------- personajes ----------------
   // Chonita es el dibujo vivo de siempre; los demás, tiras de pixel-art: 6 cuadros de reposo y 4 de saludo.
   const REPOSO = [280, 110, 110, 140, 140, 320];

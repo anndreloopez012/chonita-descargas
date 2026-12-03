@@ -173,7 +173,7 @@ main, .pie { position: relative; z-index: 1; }
 .isla-menu .isla-descargar { background: var(--crema); color: var(--noche); font-weight: 700; margin-left: 6px; }
 .isla-menu .isla-descargar:hover { background: #fff; color: var(--noche); }
 .isla-nav.abierta {
-  width: min(860px, calc(100vw - 24px));
+  width: min(940px, calc(100vw - 24px));
   height: 96px;
   border-radius: 0 0 30px 30px;
 }
@@ -847,9 +847,108 @@ h1 em { display: inline-block; font-size: 1.04em; line-height: 0.8; }
 .interruptores { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; margin-bottom: 22px; }
 .interruptores span { display: flex; align-items: center; gap: 10px; font-size: 13.5px; color: var(--texto-2); min-width: 0; }
 .interruptores i { position: relative; flex: none; width: 32px; height: 19px; border-radius: 99px; background: rgba(255, 255, 255, 0.1); border: 1px solid var(--linea-fuerte); }
-.interruptores i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: var(--crema); }
+.interruptores i::after { content: ""; position: absolute; top: 2px; left: 2px; width: 13px; height: 13px; border-radius: 50%; background: var(--crema); transition: transform 0.3s var(--entrada); }
 .interruptores i.on { background: var(--rosa); border-color: transparent; }
-.interruptores i.on::after { left: auto; right: 2px; }
+.interruptores i.on::after { transform: translateX(13px); }
+
+/* ================= bento: cada caja se mueve un momento al llegar o al pasar el mouse ================= */
+/* El JS pone .anima unos segundos; cada animación termina en el estado de reposo de la caja. */
+.ico-caja .v1, .ico-caja .v2, .ico-correo .solapa, .ico-notas path, .ico-consumo path { transform-box: fill-box; }
+.ico-equipo .v1, .ico-equipo .v2 { stroke-width: 1.2; fill: rgba(255, 190, 150, 0.12); }
+.caja.anima .ico-equipo .v1 { animation: ventana-izq 1.4s var(--entrada) 0.2s both; }
+.caja.anima .ico-equipo .v2 { animation: ventana-der 1.4s var(--entrada) 0.2s both; }
+@keyframes ventana-izq { 0%, 25% { transform: translate(3px, 1.5px) rotate(-6deg); } }
+@keyframes ventana-der { 0%, 25% { transform: translate(-4px, -1px) rotate(5deg); } }
+
+.ico-correo .aviso { fill: var(--rosa); stroke: none; transform-box: fill-box; transform-origin: center; }
+.ico-correo .solapa { stroke-dasharray: 26; }
+.caja.anima .ico-correo .solapa { animation: dibujar-26 0.9s var(--entrada) 0.15s both; }
+.caja.anima .ico-correo .aviso { animation: aparecer-punto 0.7s var(--entrada) 0.9s both; }
+@keyframes dibujar-26 { from { stroke-dashoffset: 26; } }
+@keyframes aparecer-punto { 0% { transform: scale(0); } 60% { transform: scale(1.35); } 100% { transform: scale(1); } }
+
+.ico-reunion .rec { fill: var(--rosa); stroke: none; }
+.caja.anima .ico-reunion .rec { animation: grabando 0.8s ease-in-out 3; }
+@keyframes grabando { 50% { opacity: 0.15; } }
+
+.ico-calendario .dia { fill: var(--durazno); stroke: none; }
+.caja.anima .ico-calendario .dia { animation: saltar-dia 1.5s var(--entrada) 0.1s both; }
+@keyframes saltar-dia { 0% { transform: translateX(-8.6px); opacity: 0; } 15% { opacity: 1; } 35% { transform: translateX(-8.6px); } 55% { transform: translateX(-4.3px); } 75%, 100% { transform: none; } }
+
+.ico-notas .l1 { stroke-dasharray: 8; }
+.ico-notas .l2 { stroke-dasharray: 6; }
+.caja.anima .ico-notas .l1 { animation: dibujar-8 0.7s var(--entrada) 0.2s both; }
+.caja.anima .ico-notas .l2 { animation: dibujar-6 0.6s var(--entrada) 0.75s both; }
+@keyframes dibujar-8 { from { stroke-dashoffset: 8; } }
+@keyframes dibujar-6 { from { stroke-dashoffset: 6; } }
+
+.ico-captura .esquinas, .ico-captura .lente { transform-box: view-box; transform-origin: 12px 12px; }
+.caja.anima .ico-captura .esquinas { animation: encuadrar 1s var(--entrada) 0.15s both; }
+.caja.anima .ico-captura .lente { animation: disparo 0.5s ease-out 1s both; }
+@keyframes encuadrar { from { transform: scale(1.32); opacity: 0.3; } }
+@keyframes disparo { 40% { fill: var(--durazno); transform: scale(0.8); } }
+
+.ico-memoria .satelites { transform-box: view-box; transform-origin: 12px 12px; }
+.caja.anima .ico-memoria .satelites { animation: orbitar 1.8s var(--entrada) both; }
+.caja.anima .ico-memoria .nucleo { animation: disparo 0.6s ease-out 1.3s both; transform-box: view-box; transform-origin: 12px 12px; }
+@keyframes orbitar { from { transform: rotate(-120deg); } }
+
+.ico-consumo .b1, .ico-consumo .b2, .ico-consumo .b3 { transform-origin: 50% 100%; }
+.caja.anima .ico-consumo .b1 { animation: crecer 0.8s var(--entrada) 0.15s both; }
+.caja.anima .ico-consumo .b2 { animation: crecer 0.8s var(--entrada) 0.3s both; }
+.caja.anima .ico-consumo .b3 { animation: crecer 0.8s var(--entrada) 0.45s both; }
+@keyframes crecer { from { transform: scaleY(0); } }
+
+.ico-enchufe .chispa { fill: var(--verde); stroke: none; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.caja.anima .ico-enchufe .clavija { animation: enchufar 0.9s var(--entrada) 0.15s both; }
+.caja.anima .ico-enchufe .chispa { animation: chispa 0.9s ease-out 0.9s both; }
+@keyframes enchufar { from { transform: translateY(4px); } }
+@keyframes chispa { 0% { opacity: 0; transform: scale(0.4); } 30% { opacity: 1; transform: scale(1.4); } 100% { opacity: 0; transform: scale(1); } }
+
+.caja.anima .teclas kbd { animation: pulsar 1.6s var(--entrada) both; }
+.caja.anima .teclas kbd:nth-of-type(2) { animation-delay: 0.18s; }
+.caja.anima .teclas kbd:nth-of-type(3) { animation-delay: 0.36s; }
+@keyframes pulsar { 0%, 100% { transform: none; } 12%, 55% { transform: translateY(2px); border-bottom-width: 1px; background: color-mix(in srgb, var(--durazno) 22%, var(--panel-2)); border-color: rgba(255, 190, 150, 0.45); } }
+
+.caja.anima .chips li { animation: chip-luz 0.9s var(--entrada) both; animation-delay: calc(var(--i, 0) * 0.11s + 0.1s); }
+.chips li:nth-child(2) { --i: 1; } .chips li:nth-child(3) { --i: 2; } .chips li:nth-child(4) { --i: 3; } .chips li:nth-child(5) { --i: 4; }
+.chips li:nth-child(6) { --i: 5; } .chips li:nth-child(7) { --i: 6; } .chips li:nth-child(8) { --i: 7; }
+@keyframes chip-luz { 0% { transform: translateY(6px); opacity: 0.4; } 40% { background: rgba(255, 190, 150, 0.16); border-color: rgba(255, 190, 150, 0.5); transform: none; opacity: 1; } }
+
+.oficina-filas span { position: relative; }
+.oficina-filas span::after { content: ""; position: absolute; left: 106px; right: 0; bottom: -4px; height: 1px; background: linear-gradient(90deg, var(--c), transparent); transform-origin: left; transform: scaleX(0); opacity: 0.7; }
+.caja.anima .oficina-filas span:not(.quieta)::after { animation: avanzar 2.2s var(--entrada) both; }
+.caja.anima .oficina-filas span:nth-child(2)::after { animation-delay: 0.3s; animation-duration: 1.6s; }
+@keyframes avanzar { 0% { transform: scaleX(0); opacity: 0.8; } 80% { transform: scaleX(1); opacity: 0.8; } 100% { transform: scaleX(1); opacity: 0; } }
+
+.caja.anima .interruptores i { animation: interruptor 1.3s var(--entrada) both; }
+.caja.anima .interruptores i::after { animation: perilla 1.3s var(--entrada) both; }
+.caja.anima .interruptores span:nth-child(2) i, .caja.anima .interruptores span:nth-child(2) i::after { animation-delay: 0.25s; }
+.caja.anima .interruptores span:nth-child(3) i, .caja.anima .interruptores span:nth-child(3) i::after { animation-delay: 0.5s; }
+.caja.anima .interruptores span:nth-child(4) i, .caja.anima .interruptores span:nth-child(4) i::after { animation-delay: 0.75s; }
+.caja.anima .interruptores i.on { animation-name: interruptor-on; }
+.caja.anima .interruptores i.on::after { animation-name: perilla-on; }
+@keyframes interruptor { 30%, 65% { background: var(--rosa); border-color: transparent; } }
+@keyframes perilla { 30%, 65% { transform: translateX(13px); } }
+@keyframes interruptor-on { 30%, 65% { background: rgba(255, 255, 255, 0.1); border-color: var(--linea-fuerte); } }
+@keyframes perilla-on { 0%, 100% { transform: translateX(13px); } 30%, 65% { transform: none; } }
+
+.semana { display: flex; gap: 6px; margin: 0 0 22px !important; }
+.semana span { position: relative; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; border: 1px solid var(--linea); font-family: var(--mono-f); font-size: 12px; color: var(--tenue); }
+.semana .lunes { color: var(--noche); background: var(--durazno); border-color: transparent; font-weight: 600; }
+.semana { align-items: center; flex-wrap: wrap; }
+.semana i { margin-left: 6px; padding: 3px 9px; border-radius: 999px; font-style: normal; font-family: var(--mono-f); font-size: 11.5px; color: var(--durazno); background: var(--panel-2); border: 1px solid rgba(255, 190, 150, 0.3); white-space: nowrap; }
+.caja.anima .semana span:not(.lunes) { animation: dia-pasa 0.5s ease-out both; animation-delay: calc(var(--d, 0) * 0.12s); }
+.semana span:nth-child(2) { --d: 0; } .semana span:nth-child(3) { --d: 1; } .semana span:nth-child(4) { --d: 2; } .semana span:nth-child(5) { --d: 3; } .semana span:nth-child(6) { --d: 4; } .semana span:nth-child(7) { --d: 5; }
+.caja.anima .semana .lunes { animation: lunes-llega 0.7s var(--entrada) 0.85s both; }
+.caja.anima .semana i { animation: aparecer-punto 0.6s var(--entrada) 1.3s both; }
+@keyframes dia-pasa { 50% { color: var(--crema); border-color: var(--linea-fuerte); background: rgba(255, 255, 255, 0.06); } }
+@keyframes lunes-llega { from { background: transparent; color: var(--tenue); transform: scale(0.85); } }
+
+.ver-todas { margin: 28px 0 0; display: flex; justify-content: center; }
+.ver-todas .boton { gap: 16px; padding-right: 18px; }
+.ver-todas .ico { width: 22px; height: 22px; transition: transform 0.35s var(--entrada); }
+.ver-todas .boton:hover .ico { transform: translateX(4px); }
 
 /* ================= en tu teléfono ================= */
 .telefonos { display: flex; justify-content: center; gap: clamp(14px, 2.4vw, 28px); margin: 0 auto 64px; padding-bottom: 36px; }
