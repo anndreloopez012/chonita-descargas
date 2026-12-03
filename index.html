@@ -9,15 +9,14 @@
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Chonita · tu agente vive en el notch">
-  <meta property="og:description" content="Le hablas o le escribes y resuelve. Con los planes de Claude, ChatGPT o Google que ya pagas. Para Mac, Windows y Linux, gratis.">
+  <meta property="og:description" content="Le hablas o le escribes y resuelve. Con los planes de Claude, ChatGPT o Google que ya pagas. Para Mac, Windows y Linux, con versión gratis.">
   <meta property="og:image" content="https://anndreloopez012.github.io/chonita-descargas/assets/og.png">
   <meta property="og:url" content="https://anndreloopez012.github.io/chonita-descargas/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icono-64.png">
   <link rel="apple-touch-icon" href="assets/icono-180.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fuentes/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fuentes.css">
   <link rel="stylesheet" href="assets/mascota.css">
   <link rel="stylesheet" href="assets/sitio.css">
 </head>
@@ -40,6 +39,7 @@
       <a href="#hace">Qué hace</a>
       <a href="#movil">Teléfono</a>
       <a href="#privacidad">Privacidad</a>
+      <a href="#precios">Precios</a>
       <a class="isla-descargar" href="#descargar">Descargar</a>
     </nav>
   </header>
@@ -50,7 +50,7 @@
       <div class="portada-texto">
         <p class="etiqueta entra" style="--d:0">
           <span class="chip-vivo"><i></i> Versión <b data-version>3.1.0</b></span>
-          Para Mac, Windows y Linux · gratis
+          Para Mac, Windows y Linux · versión gratis
         </p>
         <h1 class="entra" style="--d:1">Tu agente vive <em>en el notch.</em></h1>
         <p class="bajada entra" style="--d:2">
@@ -435,7 +435,7 @@
         <div class="encabezado izq revelar">
           <p class="sobre">Privacidad y cuidado</p>
           <h2>Tu equipo, <em>tus reglas.</em></h2>
-          <p>Chonita puede mucho, así que pregunta antes de lo que tiene consecuencias. Respondes con un botón, diciendo «sí» o desde tu teléfono.</p>
+          <p>Chonita puede mucho, así que pregunta antes de lo que tiene consecuencias. Respondes con un botón, diciendo «sí» o desde tu teléfono. Qué sale de tu equipo y hacia dónde, en la <a href="privacidad/">política de privacidad</a>.</p>
           <div class="confirma" aria-hidden="true">
             <span class="confirma-mascota" id="mascota-confirma"></span>
             <div>
@@ -446,7 +446,7 @@
         </div>
         <ul class="garantias">
           <li class="revelar"><b>Lo delicado se confirma.</b> Enviar mensajes, borrar, vaciar la papelera, hacer push o correr comandos que modifican: siempre pregunta antes.</li>
-          <li class="revelar"><b>Tu voz se queda contigo.</b> La entiende en tu propio equipo. El audio no se guarda ni se envía a ningún lado.</li>
+          <li class="revelar"><b>Tu voz se queda contigo.</b> La entiende en tu propio equipo. El audio del dictado no se guarda ni se envía a ningún lado.</li>
           <li class="revelar"><b>Nunca escribe contraseñas.</b> Ni las pide. El correo entra por las apps que ya usas.</li>
           <li class="revelar"><b>Lo tuyo se queda en tu equipo.</b> Tus ajustes y tu historial viven ahí. Solo sale lo que tú le mandas a tus IA.</li>
           <li class="revelar"><b>Páginas web con permiso.</b> Antes de que una IA abra una página, Chonita te muestra la dirección y pregunta.</li>
@@ -457,12 +457,86 @@
       </div>
     </section>
 
+    <!-- ============ precios ============ -->
+    <section class="seccion precios" id="precios">
+      <div class="encabezado revelar">
+        <p class="sobre">Precios</p>
+        <h2>Gratis para siempre. <em>Pro, una sola vez.</em></h2>
+        <p>La versión gratis no vence y ya hace mucho. Pro suma lo que te ahorra horas, por un único pago, sin suscripción. Las IA nunca se cobran aquí: siguen con el plan que ya pagas.</p>
+      </div>
+
+      <div class="planes">
+        <article class="plan revelar">
+          <h3>Gratis</h3>
+          <p class="plan-precio"><b>0 USD</b><span>para siempre</span></p>
+          <p class="plan-bajada">Lo del día a día, completo.</p>
+          <ul>
+            <li>El notch, la píldora y el avatar con Chonita</li>
+            <li>Chat con <b>Claude, ChatGPT y Google</b>, con relevo entre ellas</li>
+            <li>Dictado en tu equipo y «Hablar ahora» con la voz del sistema</li>
+            <li>Hoy, portapapeles, temporizadores, pomodoro, consumo e historial</li>
+            <li>Tu agenda y recordatorios</li>
+            <li>Capturas de zona, ventana y pantalla</li>
+            <li>Las herramientas básicas: apps, archivos, volumen y sistema</li>
+            <li>Todas las actualizaciones</li>
+          </ul>
+          <a class="boton boton-secundario ancho" href="#descargar">Descargar gratis</a>
+        </article>
+
+        <article class="plan plan-pro revelar">
+          <h3>Pro</h3>
+          <p class="plan-precio"><b>5 USD</b><span>un solo pago · licencia perpetua</span></p>
+          <p class="plan-bajada">Todo lo gratis, más lo que se siente de poder.</p>
+          <ul>
+            <li><b>Reuniones:</b> grabar, transcribir, resumir y copiloto en vivo</li>
+            <li><b>Correo:</b> bandeja, borradores, invitaciones y avisos</li>
+            <li><b>Memoria</b> con tus bóvedas de Obsidian, y <b>rutinas</b></li>
+            <li><b>La app del teléfono</b>, en casa y fuera de casa</li>
+            <li>Voz manos libres, voz natural y respuestas locales</li>
+            <li>Herramientas avanzadas, conexiones por MCP y oficina en vivo</li>
+            <li>Los seis personajes y toda la personalización</li>
+            <li>Hasta <b>3 equipos</b>, actualizaciones incluidas, funciona sin internet</li>
+          </ul>
+          <button class="boton boton-principal ancho" type="button" disabled aria-describedby="pro-pronto">Comprar Pro <small>Muy pronto</small></button>
+          <p class="plan-pie" id="pro-pronto">La venta todavía no está abierta. Cuando abra: 14 días de prueba sin tarjeta y reembolso completo dentro de 14 días. <a href="licencia-pro/">Términos de venta</a> · <a href="licencia-pro/#reembolsos">Reembolsos</a></p>
+        </article>
+      </div>
+
+      <details class="comparar revelar">
+        <summary>Comparar Gratis y Pro, área por área</summary>
+        <div class="comparar-tabla" tabindex="0" role="region" aria-label="Comparación de Gratis y Pro">
+          <table>
+            <thead><tr><th scope="col">Área</th><th scope="col">Gratis</th><th scope="col">Pro</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Notch, píldora y avatar</th><td>Sí, con el personaje Chonita</td><td>Los seis personajes y toda la personalización</td></tr>
+              <tr><th scope="row">Chat con las tres IA</th><td>Sí, con relevo entre ellas</td><td>Además, oficina en vivo y chats sincronizados con sus apps</td></tr>
+              <tr><th scope="row">Voz</th><td>Dictado y la voz del sistema</td><td>Manos libres, voz natural y respuestas locales con Open-Jev</td></tr>
+              <tr><th scope="row">Hoy, portapapeles, extras, consumo e historial</th><td>Sí</td><td>Sí</td></tr>
+              <tr><th scope="row">Calendario</th><td>Ver la agenda y crear recordatorios</td><td>Crear y editar eventos, invitaciones y avisos inteligentes</td></tr>
+              <tr><th scope="row">Correo</th><td class="no">No</td><td>Bandeja, borradores, invitaciones y avisos</td></tr>
+              <tr><th scope="row">Reuniones</th><td class="no">No</td><td>Detectar, grabar, transcribir, resumir y copiloto en vivo</td></tr>
+              <tr><th scope="row">Capturas</th><td>Zona, ventana y pantalla</td><td>Grabación de pantalla, editor, página larga, MP4 y GIF</td></tr>
+              <tr><th scope="row">Memoria (Obsidian)</th><td class="no">No</td><td>Galaxia, búsqueda y «Preguntar a tu IA»</td></tr>
+              <tr><th scope="row">Herramientas del agente</th><td>Las básicas</td><td>Git, GitHub, Docker, Office, VS Code, terminales, servidores, macros y video</td></tr>
+              <tr><th scope="row">Conexiones (MCP)</th><td class="no">No</td><td>MCP propio para tus IA y MCP de terceros</td></tr>
+              <tr><th scope="row">Rutinas y disparadores</th><td class="no">No</td><td>Sí</td></tr>
+              <tr><th scope="row">Equipo y sistema</th><td>Rendimiento y batería, solo lectura</td><td>Todo, con acciones</td></tr>
+              <tr><th scope="row">App del teléfono</th><td class="no">No</td><td>Completa, en casa y fuera de casa</td></tr>
+              <tr><th scope="row">Actualizaciones</th><td>Sí</td><td>Sí, todas, sin pagar de nuevo</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <p class="precios-nota revelar">Hoy, en la versión 3.1, todas las funciones se pueden usar sin costo. Lo que creas con Pro se queda en tu equipo y lo puedes ver y exportar aunque vuelvas a Gratis.</p>
+    </section>
+
     <!-- ============ descargar ============ -->
     <section class="seccion descargar" id="descargar">
       <div class="encabezado revelar">
         <p class="sobre">Descargar</p>
         <h2>Llévatela. <em>Es gratis.</em></h2>
-        <p>Versión <b data-version>3.1.0</b><span data-fecha></span>. Elige tu equipo.</p>
+        <p>Versión <b data-version>3.1.0</b><span data-fecha></span>. Elige tu equipo. La versión gratis no vence; <a href="#precios">Pro</a> es opcional.</p>
       </div>
 
       <div class="plataformas">
@@ -598,7 +672,23 @@
       <div class="acordeon">
         <details class="revelar">
           <summary>¿Cuesta algo?</summary>
-          <p>Chonita es gratis. Lo que le pide a una IA se descuenta de tu plan de Claude, ChatGPT o Google, como si lo usaras directo. Lo simple (la hora, tu agenda, el volumen, temporizadores) y lo que responde el modelo de tu equipo no gastan plan.</p>
+          <p>Descargarla y usar la versión gratis no cuesta nada y no vence. Chonita Pro costará 5 USD, un solo pago y sin suscripción, cuando abramos la venta; hoy, en la versión 3.1, todo se puede usar sin costo. Aparte, lo que Chonita le pide a una IA se descuenta de tu plan de Claude, ChatGPT o Google, como si lo usaras directo; nosotros no cobramos ni revendemos ninguna IA. Lo simple (la hora, tu agenda, el volumen, temporizadores) y lo que responde el modelo de tu equipo no gastan plan. Detalles en <a href="#precios">Precios</a>.</p>
+        </details>
+        <details class="revelar">
+          <summary>¿Qué incluye la licencia Pro y cuánto dura?</summary>
+          <p>No vence: pagas una vez y es tuya, con todas las actualizaciones incluidas. La clave va firmada y Chonita la comprueba en tu equipo, así que funciona sin internet. No incluye ninguna IA; esas siguen con tu plan. Todo está en los <a href="licencia-pro/">Términos de venta</a>.</p>
+        </details>
+        <details class="revelar">
+          <summary>¿En cuántos equipos puedo usar Pro?</summary>
+          <p>En hasta 3 equipos a la vez. Si cambias de computadora, liberas una desde Configuración → Licencia y activas la nueva.</p>
+        </details>
+        <details class="revelar">
+          <summary>¿Puedo probar Pro antes de pagar?</summary>
+          <p>Sí. Al instalar la versión que traiga Pro tendrás 14 días de prueba, sin tarjeta y sin cuenta. Al terminar, Chonita vuelve sola a Gratis sin cobrarte nada, y lo que hiciste se queda en tu equipo.</p>
+        </details>
+        <details class="revelar">
+          <summary>¿Y si me arrepiento de comprar?</summary>
+          <p>Dentro de 14 días desde la compra te devolvemos el pago completo, sin preguntas. Al reembolsar, la licencia se revoca y Chonita vuelve a Gratis. Cómo pedirlo está en <a href="licencia-pro/#reembolsos">Reembolsos</a>.</p>
         </details>
         <details class="revelar">
           <summary>¿Qué necesito para usarla?</summary>
@@ -626,7 +716,7 @@
         </details>
         <details class="revelar">
           <summary>¿Qué pasa con mis datos?</summary>
-          <p>Viven en tu equipo: tus ajustes, tu historial y lo que Chonita aprende de cómo hablarte. Solo sale lo que tú le mandas a tu IA, por el programa oficial de esa IA. La voz se procesa en tu equipo y el audio no se guarda.</p>
+          <p>Viven en tu equipo: tus ajustes, tu historial y lo que Chonita aprende de cómo hablarte. Solo sale lo que tú le mandas a tu IA, por el programa oficial de esa IA. La voz se procesa en tu equipo: el audio del dictado no se guarda, y el de una reunión queda en tu equipo hasta que decidas si lo conservas (si no decides, se borra a los 7 días). Todo, con detalle, en la <a href="privacidad/">Política de privacidad</a>.</p>
         </details>
       </div>
     </section>
@@ -638,9 +728,20 @@
     <p class="pie-texto">Tu agente de escritorio. Hecha con cariño por Andre Lopez.</p>
     <nav class="pie-enlaces" aria-label="Enlaces">
       <a href="#descargar">Descargar</a>
+      <a href="#precios">Precios</a>
       <a href="https://github.com/anndreloopez012/chonita-descargas/releases">Versiones</a>
       <a href="https://github.com/anndreloopez012/chonita-descargas">Repositorio</a>
     </nav>
+    <nav class="pie-legal" aria-label="Documentos legales">
+      <a href="terminos/">Términos de uso</a>
+      <a href="licencia-pro/">Venta y licencia Pro</a>
+      <a href="licencia-pro/#reembolsos">Reembolsos</a>
+      <a href="privacidad/">Privacidad</a>
+      <a href="cookies/">Cookies</a>
+      <a href="terceros/">Licencias y marcas</a>
+      <a href="contacto/">Contacto y soporte</a>
+    </nav>
+    <p class="pie-marcas">Claude, ChatGPT, Codex, Google, Gemini, Antigravity, Obsidian, Apple, Mac, macOS, iPhone, Windows, Linux y las demás marcas que se mencionan son de sus respectivos dueños. Chonita es un proyecto independiente: no está afiliado a ellos ni cuenta con su patrocinio.</p>
   </footer>
 
   <script src="assets/mascota.js"></script>
