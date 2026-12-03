@@ -136,3 +136,13 @@ Aquí viven los **instaladores** de cada versión (en [Releases](https://github.
 <br>
 <sub>Hecha con cariño por Andre Lopez.</sub>
 </div>
+
+## Datos del vendedor en las páginas legales
+
+Los datos del vendedor (nombre legal, dirección, NIT, correos, ley aplicable, procesador de pagos, impuestos y demás) son variables en `datos-legales.json`. Para cambiarlos, edita el `valor` y corre:
+
+```bash
+python3 scripts/datos_legales.py
+```
+
+Un valor `null` se muestra resaltado como `[[DATO: ...]]` hasta que se llene. `python3 scripts/datos_legales.py --revisar` termina con error si queda alguno; úsalo antes de abrir la venta.
