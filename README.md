@@ -85,7 +85,7 @@ Los instaladores todavía no llevan la firma de Apple ni la de Microsoft: la pri
 ## Tu equipo, tus reglas
 
 - **Lo delicado se confirma:** enviar, borrar, sobrescribir, hacer push o correr comandos que modifican.
-- **Tu voz se queda contigo:** se procesa en tu equipo y el audio no se guarda ni se envía.
+- **Tu voz se queda contigo:** se procesa en tu equipo; el audio del dictado no se guarda ni se envía, y el de una reunión queda en tu equipo hasta que decidas si lo conservas.
 - **Nunca escribe contraseñas**, ni las pide.
 - **Páginas web con permiso:** antes de que una IA abra una página, Chonita te muestra la dirección y pregunta.
 - **Lo tuyo se queda en tu equipo:** ajustes e historial viven ahí; solo sale lo que tú le mandas a tus IA.
@@ -95,7 +95,7 @@ Los instaladores todavía no llevan la firma de Apple ni la de Microsoft: la pri
 <details>
 <summary><b>¿Cuesta algo?</b></summary>
 
-Chonita es gratis. Lo que le pide a una IA se descuenta de tu plan de Claude, ChatGPT o Google, como si lo usaras directo. Lo simple no gasta plan.
+Descargarla y usar la versión gratis no cuesta nada y no vence. Chonita Pro costará 5 USD, un solo pago y sin suscripción, cuando abra la venta; hoy, en la versión 3.1, todo se puede usar sin costo. Lo que Chonita le pide a una IA se descuenta de tu plan de Claude, ChatGPT o Google, como si lo usaras directo. Detalles en [Precios](https://anndreloopez012.github.io/chonita-descargas/#precios).
 </details>
 
 <details>
@@ -116,9 +116,21 @@ Te avisa. Desde la versión 1.0.4 revisa este repositorio al abrirse y cada 6 ho
 Casi todo. En lugar del notch vive en una píldora arriba al centro o como avatar flotante, y el correo va por Outlook en Windows y por Thunderbird en Linux. Lo propio de macOS, como Apple Notes o los Atajos, no está.
 </details>
 
+## Legal
+
+[Términos de uso](https://anndreloopez012.github.io/chonita-descargas/terminos/) ·
+[Venta y licencia Pro](https://anndreloopez012.github.io/chonita-descargas/licencia-pro/) ·
+[Reembolsos](https://anndreloopez012.github.io/chonita-descargas/licencia-pro/#reembolsos) ·
+[Privacidad](https://anndreloopez012.github.io/chonita-descargas/privacidad/) ·
+[Cookies](https://anndreloopez012.github.io/chonita-descargas/cookies/) ·
+[Licencias de terceros y marcas](https://anndreloopez012.github.io/chonita-descargas/terceros/) ·
+[Contacto y soporte](https://anndreloopez012.github.io/chonita-descargas/contacto/)
+
+Claude, ChatGPT, Codex, Google, Gemini, Antigravity, Obsidian, Apple, Windows, Linux y las demás marcas mencionadas son de sus respectivos dueños. Chonita es un proyecto independiente y no está afiliado a ellos.
+
 ## Sobre este repositorio
 
-Aquí viven los **instaladores** de cada versión (en [Releases](https://github.com/anndreloopez012/chonita-descargas/releases)) y la **[página de Chonita](https://anndreloopez012.github.io/chonita-descargas/)** (`index.html` y `assets/`, publicada con GitHub Pages). El código de la app está en un repositorio privado.
+Aquí viven los **instaladores** de cada versión (en [Releases](https://github.com/anndreloopez012/chonita-descargas/releases)) y la **[página de Chonita](https://anndreloopez012.github.io/chonita-descargas/)** (`index.html`, las páginas legales en sus carpetas y `assets/`, publicada con GitHub Pages). El código de la app está en un repositorio privado.
 
 <div align="center">
 <br>
