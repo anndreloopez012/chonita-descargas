@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Licencias de terceros y marcas · Chonita</title>
+  <meta name="description" content="Componentes de código abierto que usa Chonita, sus licencias, dónde obtener su código y avisos de marcas.">
+  <meta name="theme-color" content="#0b0710">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://anndreloopez012.github.io/chonita-descargas/terceros/">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icono-64.png">
+  <link rel="apple-touch-icon" href="../assets/icono-180.png">
+  <link rel="preload" href="../assets/fuentes/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/fuentes.css">
+  <link rel="stylesheet" href="../assets/sitio.css">
+  <link rel="stylesheet" href="../assets/legal.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="grano" aria-hidden="true"></div>
+
+  <header class="isla-nav isla-legal">
+    <a class="isla-boton" href="../">
+      <img class="isla-icono" src="../assets/icono-64.png" width="24" height="24" alt="">
+      <span class="isla-nombre">Chonita</span>
+      <span class="isla-punto" aria-hidden="true"></span>
+      <span class="sr">: volver a la página principal</span>
+    </a>
+  </header>
+
+  <main id="contenido" class="documento">
+    <header class="doc-cabeza">
+      <p class="sobre">Chonita · legal</p>
+      <h1>Licencias de terceros y marcas</h1>
+      <p class="doc-meta">Versión 1.0 · Última actualización: 3 de diciembre de 2026 · Corresponde a Chonita 3.1</p>
+      <p class="doc-resumen">Chonita se apoya en programas de código abierto hechos por otras personas. Aquí están, con su licencia y dónde obtener su código, junto con los avisos de las marcas que mencionamos.</p>
+    </header>
+
+    <nav class="doc-indice" aria-label="En esta página">
+      <p>En esta página</p>
+      <ol>
+        <li><a href="#chonita">1. La licencia de Chonita</a></li>
+        <li><a href="#incluidos">2. Incluidos en el instalador</a></li>
+        <li><a href="#aparte">3. Se descargan aparte, con tu consentimiento</a></li>
+        <li><a href="#conectas">4. Programas que conectas tú</a></li>
+        <li><a href="#sitio">5. Esta página web</a></li>
+        <li><a href="#marcas">6. Marcas</a></li>
+        <li><a href="#reclamos">7. Si algo infringe tus derechos</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc-cuerpo">
+<section id="chonita">
+        <h2>1. La licencia de Chonita</h2>
+        <p>El código propio de Chonita no es de código abierto: es de <mark class="dato">[[DATO: nombre legal o razón social del vendedor]]</mark> y se usa según los <a href="../terminos/#licencia">Términos de uso</a> y, para Pro, los <a href="../licencia-pro/">Términos de venta</a>.</p>
+        <p>Los componentes de esta página conservan sus propias licencias. Nada en nuestros términos limita los derechos que esas licencias te dan sobre ellos.</p>
+      </section>
+
+      <section id="incluidos">
+        <h2>2. Incluidos en el instalador</h2>
+        <div class="tabla" tabindex="0" role="region" aria-label="Componentes incluidos en el instalador">
+          <table>
+            <thead><tr><th scope="col">Componente</th><th scope="col">Para qué</th><th scope="col">Licencia</th><th scope="col">Código</th></tr></thead>
+            <tbody>
+              <tr><td><b>Electron</b> 44.6</td><td>La base de la app de escritorio</td><td>MIT</td><td><a href="https://github.com/electron/electron">electron/electron</a></td></tr>
+              <tr><td><b>Chromium</b> y <b>Node.js</b>, dentro de Electron</td><td>Mostrar la interfaz y ejecutar la app</td><td>BSD-3-Clause, MIT y otras de sus componentes</td><td><a href="https://www.chromium.org/">chromium.org</a> · <a href="https://github.com/nodejs/node">nodejs/node</a></td></tr>
+              <tr><td><b>whisper.cpp</b> 1.9.5</td><td>Entender tu voz en tu equipo</td><td>MIT</td><td><a href="https://github.com/ggml-org/whisper.cpp/tree/v1.9.5">ggml-org/whisper.cpp</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Los textos completos de esas licencias viajan con la app: <code>LICENSE.electron.txt</code> y <code>LICENSES.chromium.html</code> en la carpeta de recursos de Chonita, y <code>native/WHISPER-LICENSE.txt</code> para whisper.cpp. El instalador de Windows se arma con NSIS (licencia zlib/libpng).</p>
+      </section>
+
+      <section id="aparte">
+        <h2>3. Se descargan aparte, con tu consentimiento</h2>
+        <p>Estos componentes no vienen en el instalador. Al primer arranque, Chonita te ofrece instalarlos, te muestra el tamaño y la licencia de cada uno y los descarga directamente de su fuente oficial, sin modificarlos, en la carpeta de Chonita de tu equipo. Puedes elegir cuáles o dejarlos para después.</p>
+        <div class="tabla" tabindex="0" role="region" aria-label="Componentes que se descargan aparte">
+          <table>
+            <thead><tr><th scope="col">Componente</th><th scope="col">Para qué</th><th scope="col">Licencia</th><th scope="col">Fuente</th></tr></thead>
+            <tbody>
+              <tr><td><b>Modelo de Whisper</b> (ggml-small)</td><td>Entender español y otros idiomas</td><td>MIT</td><td><a href="https://huggingface.co/ggerganov/whisper.cpp">ggerganov/whisper.cpp</a>, a partir de <a href="https://github.com/openai/whisper">Whisper de OpenAI</a></td></tr>
+              <tr><td><b>Open-Jev</b>, código</td><td>Responder en tu equipo, sin gastar plan</td><td>MIT</td><td><a href="https://github.com/Zefan-Cai/Open-Jev">Zefan-Cai/Open-Jev</a></td></tr>
+              <tr><td><b>Open-Jev-2B</b>, adaptador</td><td>El modelo local de Open-Jev</td><td>Apache-2.0</td><td><a href="https://huggingface.co/ZefanCai/Open-Jev-2B">ZefanCai/Open-Jev-2B</a></td></tr>
+              <tr><td><b>Qwen3.5-2B</b>, modelo base</td><td>La base del modelo local</td><td>Apache-2.0</td><td><a href="https://huggingface.co/Qwen/Qwen3.5-2B">Qwen/Qwen3.5-2B</a></td></tr>
+              <tr><td><b>VoiceStudio</b> 0.5.6</td><td>La voz natural, en Mac con chip de Apple</td><td><b>AGPL-3.0</b></td><td><a href="https://github.com/debpalash/VoiceStudio/tree/v0.5.6">debpalash/VoiceStudio</a></td></tr>
+              <tr><td><b>Kokoro-82M</b>, voces</td><td>Las voces de la voz natural</td><td>Apache-2.0</td><td><a href="https://huggingface.co/hexgrad/Kokoro-82M">hexgrad/Kokoro-82M</a>, en las versiones de <a href="https://huggingface.co/mlx-community/Kokoro-82M-bf16">mlx-community</a> y <a href="https://huggingface.co/prince-canuma/Kokoro-82M">prince-canuma</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Open-Jev y VoiceStudio también instalan su entorno de Python (por ejemplo PyTorch, MLX y Transformers), descargado del repositorio de paquetes de Python y de PyTorch. Cada paquete conserva su propia licencia, que queda junto al paquete en la carpeta de Chonita.</p>
+        <h3>La voz natural y la licencia AGPL-3.0</h3>
+        <p>VoiceStudio se distribuye bajo la <a href="https://www.gnu.org/licenses/agpl-3.0.html">GNU Affero General Public License, versión 3</a>. Chonita lo descarga sin cambios desde su repositorio oficial, lo ejecuta como un programa aparte en tu equipo y se comunica con él solo dentro de tu equipo. Su código fuente completo, en la versión exacta que usa Chonita, está en <a href="https://github.com/debpalash/VoiceStudio/tree/v0.5.6">github.com/debpalash/VoiceStudio, etiqueta v0.5.6</a>. Si algún día usamos una versión modificada, publicaremos aquí su código fuente.</p>
+      </section>
+
+      <section id="conectas">
+        <h2>4. Programas que conectas tú</h2>
+        <p>Chonita no incluye ni distribuye estos programas: los instalas desde sus sitios oficiales y los usas con tu propia cuenta, según sus términos.</p>
+        <ul>
+          <li><b>Claude Code</b>, de Anthropic.</li>
+          <li><b>Codex</b>, de OpenAI (su programa de línea de comandos es de código abierto, con licencia Apache-2.0).</li>
+          <li><b>Antigravity</b>, de Google.</li>
+          <li>Herramientas que Chonita puede usar si ya las tienes, como FFmpeg, Python, git o Docker, cada una con su licencia.</li>
+        </ul>
+      </section>
+
+      <section id="sitio">
+        <h2>5. Esta página web</h2>
+        <ul>
+          <li>Fuentes <b>Bricolage Grotesque</b>, <b>Instrument Serif</b> y <b>JetBrains Mono</b>, con licencia <a href="https://openfontlicense.org">SIL Open Font License 1.1</a>. Sus avisos: <a href="../assets/fuentes/OFL-bricolagegrotesque.txt">Bricolage Grotesque</a>, <a href="../assets/fuentes/OFL-instrumentserif.txt">Instrument Serif</a> y <a href="../assets/fuentes/OFL-jetbrainsmono.txt">JetBrains Mono</a>.</li>
+          <li>La mascota Chonita, sus ilustraciones y las capturas de la app son nuestras.</li>
+          <li>Los personajes hechos en colaboración (Orbit con Campuslands, Alki con ALCORE, Kivo con KINVO, Kivi con KINVO Express y Nimbo+ con Softplus) y esos nombres son de sus respectivos dueños.</li>
+        </ul>
+      </section>
+
+      <section id="marcas">
+        <h2>6. Marcas</h2>
+        <p>Claude y Claude Code son marcas de Anthropic. ChatGPT, Codex y OpenAI son marcas de OpenAI. Google, Gemini y Antigravity son marcas de Google. Apple, Mac, macOS, iPhone y Apple Notes son marcas de Apple. Windows, Outlook, Word, Excel, PowerPoint y Visual Studio Code son marcas de Microsoft. Linux es una marca de Linus Torvalds. Obsidian es una marca de sus creadores. Esas y las demás marcas que se mencionan en esta página o en Chonita son de sus respectivos dueños.</p>
+        <p>Las usamos solo para decir con qué programas funciona Chonita. <b>Chonita es un proyecto independiente: no está afiliado a ninguna de esas empresas, no cuenta con su patrocinio ni con su aprobación.</b></p>
+      </section>
+
+      <section id="reclamos">
+        <h2>7. Si algo infringe tus derechos</h2>
+        <p>Si crees que esta página o Chonita usan algo tuyo sin permiso (una obra, una marca o un componente con una licencia que no estamos cumpliendo), escríbenos a <mark class="dato">[[DATO: correo de soporte]]</mark> con tus datos, qué obra o marca es, dónde aparece y por qué crees que no tenemos derecho a usarla. Lo revisamos y, si tienes razón, lo corregimos o lo quitamos.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="pie pie-doc">
+    <p class="pie-marca">Chonita</p>
+    <p class="pie-texto">Tu agente de escritorio. Hecha con cariño por Andre Lopez.</p>
+    <nav class="pie-enlaces" aria-label="Enlaces">
+      <a href="../#descargar">Descargar</a>
+      <a href="../#precios">Precios</a>
+      <a href="https://github.com/anndreloopez012/chonita-descargas/releases">Versiones</a>
+    </nav>
+    <nav class="pie-legal" aria-label="Documentos legales">
+      <a href="../terminos/">Términos de uso</a>
+      <a href="../licencia-pro/">Venta y licencia Pro</a>
+      <a href="../licencia-pro/#reembolsos">Reembolsos</a>
+      <a href="../privacidad/">Privacidad</a>
+      <a href="../cookies/">Cookies</a>
+      <a href="../terceros/" aria-current="page">Licencias y marcas</a>
+      <a href="../contacto/">Contacto y soporte</a>
+    </nav>
+    <p class="pie-marcas">Claude, ChatGPT, Codex, Google, Gemini, Antigravity, Obsidian, Apple, Mac, macOS, iPhone, Windows, Linux y las demás marcas que se mencionan son de sus respectivos dueños. Chonita es un proyecto independiente: no está afiliado a ellos ni cuenta con su patrocinio.</p>
+  </footer>
+</body>
+</html>
