@@ -70,7 +70,7 @@
     }
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
   // Los hermanos aparecen en cascada.
-  for (const grupo of $$('.tres, .bento, .lista-poderes, .garantias, .plataformas, .instalar, .acordeon, .movil-lista')) {
+  for (const grupo of $$('.tres, .bento, .lista-poderes, .garantias, .planes, .plataformas, .instalar, .acordeon, .movil-lista')) {
     $$(':scope > .revelar', grupo).forEach((n, i) => n.style.setProperty('--retraso', `${Math.min(i, 8) * 70}ms`));
   }
   $$('.revelar').forEach((n) => vigia.observe(n));

@@ -1,0 +1,96 @@
+/* Documentos legales y de soporte de Chonita: la misma noche cálida de la landing, en formato de lectura. */
+:root { --resorte: cubic-bezier(0.34, 1.56, 0.64, 1); }
+
+/* ---------- la isla de estas páginas: solo vuelve al inicio ---------- */
+.isla-legal .isla-boton { text-decoration: none; color: var(--crema); }
+.isla-icono { width: 24px; height: 24px; border-radius: 7px; }
+
+/* ---------- documento ---------- */
+.documento {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 120px var(--margen) 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  grid-template-areas: "cabeza cabeza" "cuerpo indice";
+  gap: 0 56px;
+  align-items: start;
+}
+.doc-cabeza { grid-area: cabeza; max-width: 760px; margin-bottom: 48px; }
+.doc-cabeza h1 { font-size: clamp(40px, 6vw, 72px); line-height: 0.95; font-variation-settings: "opsz" 96; }
+.doc-meta { margin: 20px 0 0; font-family: var(--mono-f); font-size: 12.5px; letter-spacing: 0.02em; color: var(--tenue); }
+.doc-resumen { margin: 22px 0 0; color: var(--texto-2); font-size: clamp(17px, 1.5vw, 19px); max-width: 40em; }
+
+.doc-indice { grid-area: indice; position: sticky; top: 96px; padding: 20px 20px 22px; border-radius: 18px; background: var(--noche-2); border: 1px solid var(--linea); }
+.doc-indice p { margin: 0 0 10px; font-family: var(--mono-f); font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--coral); }
+.doc-indice ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.doc-indice a { display: block; padding: 5px 8px; border-radius: 8px; color: var(--texto-2); text-decoration: none; font-size: 14px; line-height: 1.3; }
+.doc-indice a:hover { color: var(--crema); background: rgba(255, 255, 255, 0.05); }
+
+.doc-cuerpo { grid-area: cuerpo; min-width: 0; max-width: 760px; }
+.doc-cuerpo section { padding: 6px 0 30px; border-top: 1px solid var(--linea); scroll-margin-top: 90px; }
+.doc-cuerpo section:first-child { border-top: 0; padding-top: 0; }
+.doc-cuerpo h2 { margin: 26px 0 4px; font-size: clamp(24px, 2.6vw, 30px); line-height: 1.1; letter-spacing: -0.03em; }
+.doc-cuerpo section:first-child h2 { margin-top: 0; }
+.doc-cuerpo h3 { margin: 24px 0 0; font-size: 19px; line-height: 1.2; letter-spacing: -0.02em; }
+.doc-cuerpo p, .doc-cuerpo li { color: var(--texto-2); font-size: 16.5px; }
+.doc-cuerpo p { margin: 14px 0 0; }
+.doc-cuerpo ul, .doc-cuerpo ol { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+.doc-cuerpo li::marker { color: var(--coral); }
+.doc-cuerpo b, .doc-cuerpo strong { color: var(--crema); }
+.doc-cuerpo a { color: var(--durazno); text-underline-offset: 3px; text-decoration-color: rgba(255, 190, 150, 0.4); }
+.doc-cuerpo a:hover { text-decoration-color: currentColor; }
+.doc-cuerpo code { overflow-wrap: anywhere; }
+
+/* Un recuadro para lo que no se debe pasar por alto. */
+.doc-nota { margin: 18px 0 0; padding: 18px 22px; border-radius: 18px; background: color-mix(in srgb, var(--durazno) 6%, var(--noche-2)); border: 1px solid rgba(255, 190, 150, 0.22); }
+.doc-nota p:first-child { margin-top: 0; }
+.doc-nota.aviso-cabeza { margin: 26px 0 0; }
+
+/* En corto: el resumen de un documento largo. */
+.doc-cuerpo .en-corto { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.en-corto li { position: relative; padding: 14px 18px 14px 48px; border-radius: 16px; background: var(--panel); border: 1px solid var(--linea); }
+.en-corto li::before { content: ""; position: absolute; left: 18px; top: 18px; width: 18px; height: 18px; border-radius: 50%; background: rgba(95, 220, 162, 0.14) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235fdca2' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center / 11px no-repeat; }
+.en-corto li::marker { content: ""; }
+
+/* Tablas: se desplazan solas en pantallas angostas. */
+.tabla { margin: 18px 0 0; overflow-x: auto; border-radius: 16px; border: 1px solid var(--linea); }
+.tabla:focus-visible { outline: 2px solid var(--durazno); outline-offset: 3px; }
+.tabla table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 560px; }
+.tabla th, .tabla td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--linea); color: var(--texto-2); }
+.tabla th { font-weight: 650; color: var(--crema); background: var(--noche-2); font-size: 14px; }
+.tabla tr:last-child td { border-bottom: 0; }
+.tabla td b { color: var(--crema); }
+
+/* Datos de contacto en ficha. */
+.ficha { margin: 18px 0 0; display: grid; gap: 0; border-top: 1px solid var(--linea); }
+.ficha div { display: grid; grid-template-columns: minmax(150px, 0.4fr) 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--linea); }
+.ficha dt { font-family: var(--mono-f); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--coral); padding-top: 3px; }
+.ficha dd { margin: 0; color: var(--texto-2); font-size: 16.5px; }
+
+/* Marcador de un dato que falta y solo puede dar el dueño. Visible a propósito. */
+mark.dato {
+  font-family: var(--mono-f);
+  font-size: 0.82em;
+  padding: 0.08em 0.4em;
+  border-radius: 6px;
+  border: 1px dashed var(--durazno);
+  background: rgba(255, 190, 150, 0.1);
+  color: var(--durazno);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* ---------- pie de estas páginas ---------- */
+.pie-doc { padding-top: clamp(80px, 10vw, 120px); }
+.pie-doc .pie-marca { font-size: clamp(56px, 11vw, 120px); }
+
+@media (max-width: 960px) {
+  .documento { grid-template-columns: minmax(0, 1fr); grid-template-areas: "cabeza" "indice" "cuerpo"; padding-top: 100px; }
+  .doc-indice { position: static; margin-bottom: 36px; }
+  .doc-indice ol { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+}
+@media (max-width: 640px) {
+  .ficha div { grid-template-columns: 1fr; gap: 4px; }
+  .en-corto li { padding-left: 44px; }
+}

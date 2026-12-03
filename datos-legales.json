@@ -1,0 +1,18 @@
+{
+  "_ayuda": "Datos del vendedor que usan las páginas legales. Cambia un valor y corre: python3 scripts/datos_legales.py. Un valor null se muestra como [[DATO: ...]] resaltado hasta que lo llenes.",
+  "vendedor": { "etiqueta": "nombre legal o razón social del vendedor", "valor": "Andre Lopez" },
+  "direccion": { "etiqueta": "dirección legal y país del vendedor", "valor": "Guatemala" },
+  "nit": { "etiqueta": "NIT u otra identificación tributaria, si aplica", "valor": null },
+  "correo_soporte": { "etiqueta": "correo de soporte", "valor": "andrelopez012@gmail.com", "correo": true },
+  "correo_privacidad": { "etiqueta": "correo de privacidad", "valor": "andrelopez012@gmail.com", "correo": true },
+  "horario": { "etiqueta": "horario y tiempo de respuesta del soporte", "valor": "lunes a viernes; respondemos en un máximo de 2 días hábiles" },
+  "vigencia": { "etiqueta": "fecha de vigencia", "valor": "3 de diciembre de 2026" },
+  "ley": { "etiqueta": "ley aplicable", "valor": "las leyes de la República de Guatemala" },
+  "tribunales": { "etiqueta": "tribunales competentes", "valor": "los tribunales competentes de la ciudad de Guatemala" },
+  "procesador": { "etiqueta": "procesador de pagos definitivo (Stripe directo o un vendedor registrado)", "valor": "Stripe" },
+  "impuestos": { "etiqueta": "impuestos incluidos en el precio o sumados según el país", "valor": "El precio ya incluye los impuestos que correspondan." },
+  "factura": { "etiqueta": "si se emite factura (por ejemplo, factura electrónica FEL en Guatemala) y cómo pedirla", "valor": "Si necesitas factura, escríbenos al correo de soporte con tus datos fiscales y la fecha de la compra." },
+  "correo_saliente": { "etiqueta": "servicio de correo saliente", "valor": null },
+  "servidor": { "etiqueta": "lugar donde se aloja el servidor de licencias", "valor": "Un servidor privado virtual (VPS) administrado por nosotros" },
+  "plazo_registros": { "etiqueta": "plazo legal de conservación de registros de venta", "valor": "El plazo que exijan las leyes tributarias y mercantiles de Guatemala" }
+}
