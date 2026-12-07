@@ -299,8 +299,11 @@
       const version = String(rel.tag_name || '').replace(/^v/, '');
       const fecha = rel.published_at ? new Date(rel.published_at).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
       aplicar(version, fecha);
-      // Las novedades de la 3.1 ya vienen escritas en la página; las de una versión más nueva salen de la publicación.
-      if (version && !/^3\.1(\.|$)/.test(version)) novedades(rel.body, version);
+      // Las novedades de la 3.2 ya vienen escritas en la página, con el aviso de que todavía no se publica.
+      // Al publicarse la 3.2 el aviso se va solo; las de una versión más nueva salen de la publicación.
+      const avisoPendiente = $('#novedades-pendiente');
+      if (avisoPendiente && version && !/^3\.[01](\.|$)/.test(version)) avisoPendiente.hidden = true;
+      if (version && !/^3\.[12](\.|$)/.test(version)) novedades(rel.body, version);
     })
     .catch(() => { /* se quedan los enlaces de la versión que trae la página */ });
 

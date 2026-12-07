@@ -504,6 +504,9 @@ h1 em { display: inline-block; font-size: 1.04em; line-height: 0.8; }
 .medidor em { font-family: var(--mono-f); font-size: 11.5px; color: var(--tenue); }
 .consumo-pie { margin: 6px 0 0; font-size: 12.5px; color: var(--tenue); }
 
+/* El nivel de los deslizadores de Sonido (de 0 a 1). Registrado para que se anime entre pasos sin tocar el diseño. */
+@property --sn-v { syntax: "<number>"; inherits: true; initial-value: 0.5; }
+
 /* ================= bento ================= */
 .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
 .caja {
@@ -999,6 +1002,68 @@ h1 em { display: inline-block; font-size: 1.04em; line-height: 0.8; }
 .requisitos dt { font-family: var(--mono-f); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--coral); }
 .requisitos dd { margin: 6px 0 0; color: var(--texto-2); font-size: 15px; }
 
+/* ================= Sonido (3.2) y piezas nuevas del bento ================= */
+.nuevo-enlace { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 18px; padding: 7px 16px 7px 7px; border-radius: 999px; border: 1px solid var(--linea-fuerte); background: rgba(255, 255, 255, 0.03); color: var(--crema); text-decoration: none; font-size: 14.5px; font-weight: 600; transition: border-color 0.3s, background 0.3s; }
+.nuevo-enlace span, .nuevo-marca { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 8px; border-radius: 999px; font-family: var(--mono-f); font-size: 11.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: #ff9dba; background: rgba(255, 79, 134, 0.1); border: 1px solid rgba(255, 79, 134, 0.34); }
+.nuevo-enlace span::before, .nuevo-marca::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.nuevo-enlace::after { content: "→"; color: var(--durazno); transition: transform 0.35s var(--entrada); }
+.nuevo-enlace:hover { border-color: rgba(255, 79, 134, 0.45); background: rgba(255, 79, 134, 0.06); }
+.nuevo-enlace:hover::after { transform: translateX(3px); }
+
+.sonido-caja { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(24px, 4vw, 56px); align-items: center; background: radial-gradient(90% 120% at 100% 100%, rgba(255, 79, 134, 0.12), transparent 60%), var(--panel); }
+.sonido-caja:hover { background: radial-gradient(90% 120% at 100% 100%, rgba(255, 79, 134, 0.15), transparent 60%), var(--panel-2); }
+.nuevo-marca { margin: 0 0 18px !important; font-size: 11.5px !important; color: #ff9dba !important; }
+.sonido-caja h3 { font-size: clamp(26px, 2.8vw, 34px); letter-spacing: -0.035em; }
+.sonido-caja h3 em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--durazno); }
+.sonido-texto > p:not(.nuevo-marca) { max-width: 30em; }
+.enlace-flecha { display: inline-flex; gap: 8px; margin-top: 18px; color: var(--durazno); font-weight: 600; font-size: 15px; text-decoration: none; }
+.enlace-flecha::after { content: "→"; transition: transform 0.35s var(--entrada); }
+.enlace-flecha:hover::after { transform: translateX(3px); }
+.mezcla { display: grid; gap: 14px; padding: 20px 22px; border-radius: 18px; background: rgba(7, 5, 10, 0.72); border: 1px solid var(--linea); }
+.mezcla p { margin: 0 !important; }
+.mezcla-general { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--linea); font-family: var(--mono-f); font-size: 11.5px !important; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tenue) !important; }
+.mezcla-general b { font-family: var(--display); font-size: 24px; letter-spacing: -0.03em; color: var(--crema); text-transform: none; }
+.mezcla-fila { display: grid; grid-template-columns: 4.6em minmax(0, 1fr) 3.6em; align-items: center; gap: 14px; font-size: 14px !important; }
+.mezcla-fila b { color: var(--crema); font-weight: 600; }
+.mezcla-fila small { font-family: var(--mono-f); font-size: 12.5px; color: var(--texto-2); text-align: right; }
+.mz-pista { position: relative; display: block; height: 22px; }
+.mz-pista::before, .mz-pista i { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 4px; border-radius: 99px; }
+.mz-pista::before { background: rgba(255, 255, 255, 0.1); }
+.mz-pista i { background: #ff9dba; transform-origin: left; transform: scaleX(var(--sn-v)); }
+.mz-pista u { position: absolute; left: 0; right: 0; top: 0; height: 18px; transform: translateX(calc(var(--sn-v) * 100%)); }
+.mz-pista u::after { content: ""; position: absolute; left: -8px; top: 1px; width: 16px; height: 16px; border-radius: 50%; background: var(--crema); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55); }
+.mz-pista s { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 99px; background: rgba(255, 255, 255, 0.05); overflow: hidden; }
+.mz-pista em { display: block; height: 100%; width: calc(var(--sn-v) * 92%); border-radius: inherit; background: rgba(255, 157, 186, 0.7); transform-origin: left; animation: mz-nivel 0.9s ease-in-out infinite alternate; }
+.m2 .mz-pista em { animation-duration: 0.7s; animation-delay: -0.3s; }
+.m3 .mz-pista em { animation-duration: 1.15s; animation-delay: -0.5s; }
+@keyframes mz-nivel { 0% { transform: scaleX(0.45); } 35% { transform: scaleX(0.95); } 60% { transform: scaleX(0.62); } 100% { transform: scaleX(1); } }
+.mezcla-salidas { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px solid var(--linea); font-size: 13px !important; }
+.mezcla-salidas span { margin-right: 4px; font-family: var(--mono-f); font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tenue); }
+.mezcla-salidas i { font-style: normal; padding: 4px 11px; border-radius: 999px; border: 1px dashed var(--linea-fuerte); color: var(--texto-2); }
+.mezcla-salidas i.on { border-style: solid; border-color: rgba(255, 157, 186, 0.45); background: rgba(255, 79, 134, 0.14); color: var(--crema); }
+/* al llegar o al pasar el mouse: Spotify baja, Zoom sube y se marcan los audífonos */
+.caja.anima .m2 .mz-pista { animation: mz-baja 1.5s var(--entrada) 0.2s both; }
+.caja.anima .m3 .mz-pista { animation: mz-sube 1.6s var(--entrada) 0.6s both; }
+.caja.anima .m1 .mz-pista { animation: mz-mece 1.6s var(--entrada) 0.1s both; }
+.caja.anima .mezcla-salidas .dos { animation: mz-marca 0.6s var(--entrada) 1.6s both; }
+@keyframes mz-baja { from { --sn-v: 0.667; } }
+@keyframes mz-sube { from { --sn-v: 0.667; } }
+@keyframes mz-mece { 40% { --sn-v: 0.5; } }
+@keyframes mz-marca { from { border-style: dashed; border-color: var(--linea-fuerte); background: transparent; color: var(--texto-2); } }
+
+.paleta-mini { display: flex; align-items: center; gap: 6px; margin: 0 0 22px !important; font-size: 14px !important; }
+.paleta-mini kbd { font-size: 13px; }
+.paleta-mini span { margin-left: 8px; padding: 5px 12px; border-radius: 10px; border: 1px solid var(--linea); background: rgba(255, 255, 255, 0.04); color: var(--crema); font-family: var(--mono-f); font-size: 13px; }
+.paleta-mini b { font-size: 22px; letter-spacing: -0.03em; color: var(--durazno); }
+.ico-presenta .velo { transform-box: fill-box; transform-origin: left; }
+.caja.anima .ico-presenta .velo { animation: velo 1.4s var(--entrada) 0.2s both; }
+@keyframes velo { 0% { opacity: 1; filter: none; } 100% { opacity: 0.35; } }
+.chips li:nth-child(9) { --i: 8; } .chips li:nth-child(10) { --i: 9; } .chips li:nth-child(11) { --i: 10; } .chips li:nth-child(12) { --i: 11; }
+
+.novedades-pendiente { margin: 10px 0 0; padding: 10px 14px; border-radius: 12px; font-size: 14.5px; color: var(--texto-2); background: rgba(255, 79, 134, 0.06); border: 1px dashed rgba(255, 157, 186, 0.35); }
+.novedades-pendiente b { color: var(--crema); font-weight: 650; }
+.novedades-enlaces { margin: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+
 /* ================= pantallas angostas ================= */
 @media (max-width: 960px) {
   .portada { grid-template-columns: 1fr; padding-top: 110px; text-align: left; gap: 10px; }
@@ -1010,7 +1075,7 @@ h1 em { display: inline-block; font-size: 1.04em; line-height: 0.8; }
   .priv-grid .encabezado { position: static; }
   .bento { grid-template-columns: repeat(2, 1fr); }
   .c2, .c3 { grid-column: span 1; }
-  .c3:nth-child(-n+2), .c6, .bento > :nth-last-child(2) { grid-column: span 2; }
+  .c3:nth-child(-n+2), .c6 { grid-column: span 2; }
   .lista-poderes li { grid-template-columns: 40px 1fr; gap: 6px 14px; }
   .lista-poderes span, .lista-poderes q { grid-column: 2; }
   .personajes-grid { grid-template-columns: 1fr; }
@@ -1039,7 +1104,9 @@ h1 em { display: inline-block; font-size: 1.04em; line-height: 0.8; }
   .isla-nav.abierta .isla-menu { display: flex; }
   .acciones .boton { width: 100%; }
   .bento { grid-template-columns: 1fr; }
-  .c2, .c3, .c3:nth-child(-n+2), .c6, .bento > :nth-last-child(2) { grid-column: span 1; }
+  .c2, .c3, .c3:nth-child(-n+2), .c6 { grid-column: span 1; }
+  .sonido-caja { grid-template-columns: 1fr; }
+  .nuevo-enlace { border-radius: 18px; }
   .pantalla { aspect-ratio: 3 / 4; border-radius: 20px; }
   .demo-isla.abierta { width: 92%; height: 80%; }
   .dock i { width: 26px; height: 26px; }
