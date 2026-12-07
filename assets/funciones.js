@@ -74,6 +74,7 @@
     { t: '<em style="--c:var(--claude)">Claude</em> · escribiendo el resumen', estado: 'trabajando', der: 'punto', c: 'var(--claude)', pie: 'Qué hace cada IA, a la vista.', ancho: true },
     { t: '24:59', estado: 'trabajando', der: 'punto', c: 'var(--durazno)', reloj: true, pie: 'La cuenta regresiva se queda en el notch.' },
     { t: '<em style="--c:var(--rosa)">Grabando</em> · Reunión con el equipo', estado: 'escuchando', der: 'punto', c: 'var(--rosa)', pie: 'Graba, transcribe y resume tus reuniones.', ancho: true },
+    { t: '<em style="--c:var(--rosa)">Sonido</em> · Spotify al 30 %', estado: 'listo', der: 'ondas', c: 'var(--rosa)', pie: 'El volumen de cada app, también por voz.', ancho: true },
     { t: '<em style="--c:var(--codex)">Correo</em> · 3 por responder', estado: 'listo', der: 'punto', c: 'var(--codex)', pie: 'Lo importante de tu correo, sin abrirlo.', ancho: true },
     { t: '<em style="--c:var(--agy)">Rutina</em> · pendientes del lunes', estado: 'hablando', der: 'punto', c: 'var(--agy)', pie: 'Tus rutinas se disparan solas.', ancho: true },
     { t: 'Hecho', estado: 'listo', der: 'punto', c: 'var(--verde)', pie: 'Y te dice cuando termina.' },
