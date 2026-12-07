@@ -95,7 +95,7 @@ Los instaladores todavía no llevan la firma de Apple ni la de Microsoft: la pri
 <details>
 <summary><b>¿Cuesta algo?</b></summary>
 
-Descargarla y usar la versión gratis no cuesta nada y no vence. Chonita Pro costará 5 USD, un solo pago y sin suscripción, cuando abra la venta; hoy, en la versión 3.1, todo se puede usar sin costo. Lo que Chonita le pide a una IA se descuenta de tu plan de Claude, ChatGPT o Google, como si lo usaras directo. Detalles en [Precios](https://anndreloopez012.github.io/chonita-descargas/#precios).
+Descargarla y usar la versión gratis no cuesta nada y no vence. Chonita Pro costará 5 USD, un solo pago y sin suscripción, cuando abra la venta; hoy, en la versión 3.2, todo se puede usar sin costo. Lo que Chonita le pide a una IA se descuenta de tu plan de Claude, ChatGPT o Google, como si lo usaras directo. Detalles en [Precios](https://anndreloopez012.github.io/chonita-descargas/#precios).
 </details>
 
 <details>
